@@ -29,7 +29,13 @@ Depuis la racine du projet :
 python3 -m http.server 8080
 ```
 
-Puis ouvrir `http://localhost:8080`.
+Pour la vue 3D des monuments, installer d’abord les dépendances :
+
+```bash
+npm ci
+```
+
+Puis ouvrir `http://localhost:8080` et cliquer sur **Ouvrir la vue 3D des monuments Atlas**.
 
 ## Vérifications
 

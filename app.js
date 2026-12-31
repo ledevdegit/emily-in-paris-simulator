@@ -699,6 +699,11 @@ liteCheckbox.addEventListener('change', () => {
   if (state.geography) renderGeography();
 });
 
+document.querySelector('#open-viewer')?.addEventListener('click', async () => {
+  const { openViewer } = await import('./viewer3d.js');
+  await openViewer();
+});
+
 renderBase();
 loadGeography();
 renderMap();

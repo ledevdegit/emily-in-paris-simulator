@@ -19,6 +19,13 @@ La ligne 18, présentée comme une préfiguration par le simulateur, est exclue 
 - Sources géographiques indiquées par le site : `https://paris-atlas-street-explorer.openai.chatgpt.site/data/sources.json`
 - Les photos, modèles 3D, sons et scripts ne sont pas copiés dans ce projet. Leurs licences respectives restent applicables.
 
+## Models 3D Atlas
+
+- Manifeste : `models/landmarks.json` et `models/credits.json`.
+- 24 models GLB originaux et 76 textures sont inclus dans `models/`.
+- Les models sont chargés avec Three.js et DRACOLoader ; les textures externes sont conservées dans `models/surfaces/`.
+- Les licences et crédits des materials, photographs et sources géographiques sont conservés dans `models/credits.json`.
+
 ## Code
 
-Le code de cette application est une réimplémentation légère en HTML, CSS, SVG et JavaScript. Les fichiers minifiés récupérés sur les deux sites ne sont pas intégrés au dépôt.
+Le code de cette application est une réimplémentation légère en HTML, CSS, SVG et JavaScript. Les fichiers minifiés récupérés sur les deux sites ne sont pas intégrés au dépôt. Three.js est une dépendance npm sous licence MIT.
