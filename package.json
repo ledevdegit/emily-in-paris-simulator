@@ -1,0 +1,13 @@
+{
+  "name": "paris-a-pied-metro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check data.js && node --check geography.js && node --check routing.js && node --check game.js && node --check schedules.js && node --check viewer3d.js && node --check app.js",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}

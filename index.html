@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Un petit jeu web pour marcher dans Paris, découvrir les monuments et prendre le métro, sans 3D ni tuiles externes.">
+    <title>Paris à pied & métro — le jeu</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="importmap">
+      {"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}
+    </script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Paris à pied et métro, accueil">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>Paris, simplement.</span>
+        </a>
+        <span class="light-badge">JEU LÉGER · SVG 2D</span>
+      </header>
+
+      <main class="layout">
+        <aside class="panel" aria-label="Contrôles du jeu">
+          <div class="intro">
+            <p class="eyebrow">TON AVENTURE COMMENCE ICI</p>
+            <h1>Paris à pied & métro</h1>
+            <p>Marche jusqu’aux monuments, découvre les stations et prends le train pour continuer ton exploration.</p>
+          </div>
+
+          <section class="game-hud" aria-label="Position actuelle">
+            <p class="eyebrow">TA POSITION</p>
+            <strong id="location-name">Châtelet</strong>
+            <p id="location-detail">Tu es près d’une station de métro.</p>
+            <span id="nearby-station" class="nearby-station">Station Châtelet à portée</span>
+          </section>
+
+          <div class="dpad" aria-label="Se déplacer à pied">
+            <span></span>
+            <button type="button" data-direction="arrowup" aria-label="Marcher vers le haut">↑</button>
+            <span></span>
+            <button type="button" data-direction="arrowleft" aria-label="Marcher vers la gauche">←</button>
+            <span class="dpad-center" aria-hidden="true">●</span>
+            <button type="button" data-direction="arrowright" aria-label="Marcher vers la droite">→</button>
+            <span></span>
+            <button type="button" data-direction="arrowdown" aria-label="Marcher vers le bas">↓</button>
+            <span></span>
+          </div>
+          <p class="controls-help">Flèches ou WASD pour marcher · clic pour viser · E pour monter ou descendre</p>
+
+          <div id="destination-field" class="field" hidden>
+            <label for="destination">Ta destination en métro</label>
+            <select id="destination"></select>
+          </div>
+
+          <button type="button" id="action-button" class="primary-button">Monter au métro Châtelet</button>
+          <button type="button" id="cancel-button" class="secondary-button" hidden>Rester à pied</button>
+          <button type="button" id="open-viewer" class="secondary-button">Ouvrir la vue 3D des monuments Atlas</button>
+
+          <label class="lite-toggle" for="lite">
+            <input type="checkbox" id="lite" checked>
+            <span>
+              <strong>Mode économie</strong>
+              <small>Réduit la fréquence d’affichage pour les petits PC.</small>
+            </span>
+          </label>
+
+          <section id="metro-info" class="itinerary" aria-live="polite" hidden></section>
+          <section id="schedule-panel" class="itinerary schedule-panel" aria-live="polite" hidden></section>
+
+          <section class="discoveries" aria-label="Progression de l’exploration">
+            <p class="eyebrow">TON EXPLORATION</p>
+            <strong id="discovery-progress">1/12 lieux · 1 station</strong>
+            <ul id="discovery-list" class="discovery-list"></ul>
+          </section>
+        </aside>
+
+        <section class="map-card" aria-label="Carte de jeu de Paris">
+          <div class="map-header">
+            <div>
+              <p class="eyebrow">TON TERRAIN DE JEU</p>
+              <h2 id="map-title">Explore Paris à pied</h2>
+            </div>
+            <span id="map-mode" class="map-mode">À PIED</span>
+          </div>
+
+          <svg id="map" viewBox="0 0 1000 700" role="img" aria-labelledby="map-title">
+            <g id="base-layer"></g>
+            <g id="geography-layer"></g>
+            <g id="lines-layer"></g>
+            <g id="route-layer"></g>
+            <g id="locations-layer"></g>
+            <g id="traveler-layer"></g>
+          </svg>
+
+          <div class="map-footer">
+            <span id="status" role="status">Tu es à Châtelet. Marche avec les flèches ou clique sur la carte.</span>
+            <span class="offline-note">Aucune tuile externe</span>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Paris à pied & métro</span>
+        <span>Plan schématique · <a href="DATA_SOURCES.md">sources des données</a></span>
+      </footer>
+    </div>
+    <div id="viewer-modal" class="viewer-modal" hidden>
+      <section class="viewer-dialog" role="dialog" aria-modal="true" aria-labelledby="viewer-title">
+        <header class="viewer-header">
+          <div>
+            <p class="eyebrow">RESSOURCES ORIGINALES ATLAS</p>
+            <h2 id="viewer-title">Vue 3D des monuments</h2>
+          </div>
+          <button type="button" id="close-viewer" class="secondary-button">Fermer</button>
+        </header>
+        <div class="viewer-toolbar">
+          <label for="model-select">Monument</label>
+          <select id="model-select"></select>
+        </div>
+        <div id="viewer-canvas" class="viewer-canvas" aria-label="Visualisation 3D du monument"></div>
+        <p id="viewer-status" class="viewer-status" role="status">Sélectionnez un monument.</p>
+      </section>
+    </div>
+    <noscript>Activez JavaScript pour jouer à Paris à pied et en métro.</noscript>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

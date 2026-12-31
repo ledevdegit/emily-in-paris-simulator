@@ -1,0 +1,785 @@
+{
+  "collection": "Paris landmark reconstructions",
+  "geometry": "Original, meter-scale Blender reconstructions. Major dimensions and silhouettes use published measurements and mapped building geometry. Sculptures, smaller architectural elements and surface weathering are representative interpretations.",
+  "georeferencing": {
+    "credit": "© OpenStreetMap contributors via OpenFreeMap",
+    "license": "ODbL 1.0",
+    "url": "https://www.openstreetmap.org/copyright",
+    "use": "Monument locations, orientations, Louvre wings and six courtyard footprints, and four Pont Alexandre III sculpture positions. The Louvre footprint data is included with the Blender source."
+  },
+  "materials": {
+    "credit": "Poly Haven, White Plaster Rough 01",
+    "license": "CC0",
+    "url": "https://polyhaven.com/a/white_plaster_rough_01",
+    "use": "Photographed grain tinted and combined with authored masonry courses, tooling and metal weathering."
+  },
+  "references": [
+    {
+      "landmark": "Tour Eiffel",
+      "source": "Société d’Exploitation de la Tour Eiffel",
+      "url": "https://www.toureiffel.paris/fr/le-monument/chiffres-cle"
+    },
+    {
+      "landmark": "Notre-Dame de Paris",
+      "source": "Cathédrale Notre-Dame de Paris",
+      "url": "https://www.notredamedeparis.fr/en/understand/architecture/plans/"
+    },
+    {
+      "landmark": "Arc de Triomphe",
+      "source": "Centre des monuments nationaux",
+      "url": "https://www.paris-arc-de-triomphe.fr/visiter/informations-pratiques"
+    },
+    {
+      "landmark": "Pyramide du Louvre",
+      "source": "Musée du Louvre",
+      "url": "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol"
+    },
+    {
+      "landmark": "Dôme des Invalides",
+      "source": "Musée de l’Armée",
+      "url": "https://www.musee-armee.fr/magazine/patrimoine-le-lanternon.html"
+    },
+    {
+      "landmark": "Obélisque de Louxor",
+      "source": "Ville de Paris",
+      "url": "https://www.paris.fr/pages/la-concorde-une-place-aux-multiples-facettes-22106"
+    },
+    {
+      "landmark": "Grand Palais",
+      "source": "GrandPalaisRmn",
+      "url": "https://www.grandpalais.fr/fr/grand-palais-site-olympique-et-paralympique-de-paris-2024"
+    },
+    {
+      "landmark": "Musée d’Orsay",
+      "source": "Musée d’Orsay",
+      "url": "https://www.musee-orsay.fr/fr/magazine/2024-12-19/de-la-gare-au-musee"
+    },
+    {
+      "landmark": "Hôtel de Ville",
+      "source": "Ville de Paris",
+      "url": "https://www.paris.fr/pages/l-hotel-de-ville-abrite-cinq-lieux-insolites-7659"
+    },
+    {
+      "landmark": "Pont Alexandre III",
+      "source": "Ville de Paris and Petit Palais",
+      "url": "https://cdn.paris.fr/paris/2019/07/24/d3044a4ea25d868f94b5ed9565de93ad.pdf"
+    },
+    {
+      "landmark": "Les Cavaliers du pont d’Iéna",
+      "source": "Ville de Paris, conservation and restoration photographs",
+      "url": "https://www.paris.fr/pages/lifting-reussi-pour-les-cavaliers-du-pont-d-iena-27479"
+    },
+    {
+      "landmark": "Panthéon",
+      "source": "Centre des monuments nationaux, exterior architecture and peristyle dimensions",
+      "url": "https://www.paris-pantheon.fr/var/cmn_inter/storage/original/application/a8dc078f6bce60fa9867ae49ef72562b.pdf"
+    },
+    {
+      "landmark": "Patchwork Opéra",
+      "source": "Patchwork · bureau Opéra",
+      "url": "https://www.patchwork.co/adresses/opera-paris-2",
+      "use": "Official 27–29 rue de Choiseul address."
+    },
+    {
+      "landmark": "Patchwork Opéra",
+      "source": "Panoramax · July 2025 entrance and October 2026 boulevard view",
+      "url": "https://panoramax.ign.fr/?pic=dba832bf-2151-400f-8a52-ad6e4343631f&seq=131d48f7-16d7-4a94-bc5d-53a1dd87aa11",
+      "corner": "https://api.panoramax.xyz/api/collections/f5367354-9164-4065-81be-962341f29629/items/947c4781-4aca-4507-8c2a-3b4fd6627622",
+      "use": "Visual references for original modeled geometry and authored lettering. BD TOPO exterior outlines and eave heights use the packaged Paris building survey."
+    }
+  ],
+  "decoder": {
+    "credit": "Google Draco",
+    "license": "Apache 2.0",
+    "url": "https://github.com/google/draco",
+    "licenseFile": "draco/LICENSE.txt"
+  },
+  "landmarkRoofSurvey": {
+    "credit": "IGN BD ORTHO and LiDAR HD, Licence Ouverte 2.0",
+    "source": "https://geoservices.ign.fr/lidarhd",
+    "imagery": "/data/ortho/index.json",
+    "garnier": "BD ORTHO tile -2_-2 locates the auditorium centre and longitudinal stage roof. In the packed LiDAR roof cap of building 270 in cell -3_-4, sampled points on the dome reach 49.0 m and the high stage ridge reaches 64.2 m. The statue, ribs, mouldings and unmeasured sections are reconstructions. The 2009 WikiCommons south photograph and archived 2017 Panoramax station informed the street silhouette."
+  },
+  "louvreWesternPavilions": {
+    "credit": "immergis, Panoramax, 8 May 2025. Etalab Open Licence 2.0",
+    "source": "https://explore.panoramax.fr/#focus=pic&pic=4d00fdf8-6aff-4802-9d60-79f1edc66bc6",
+    "local": "/panoramas/louvre-trail.webp",
+    "use": "Reference for original masonry dormers on the returning elevations of the western courtyard pavilions and the balance of glazing and metal in the pyramid."
+  },
+  "courtyardPhotograph": {
+    "title": "Cour Napoléon · Aile Mollien courtyard arcade",
+    "sourceTitle": "Paris - Palais du Louvre: Aile Mollien",
+    "author": "Fred Romero (corno.fulgur75)",
+    "source": "https://www.flickr.com/photos/129231073@N06/30259954910/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Paris_-_Palais_du_Louvre_Aile_Mollien_(30259954910).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "captured": "2016-06-07",
+    "adaptation": "Two facade bays cropped and perspective-rectified. Daylight color and exposure balanced, foreground lamp patched from an adjacent bay, repeat edges blended.",
+    "width": 790,
+    "height": 1392,
+    "aspect": 0.5675287356321839,
+    "bays": 2,
+    "intendedHeightMeters": 22,
+    "intendedWidthMeters": 12.49,
+    "mapDerivatives": "A relief normal and a metal/roughness texture were estimated from the rectified photograph."
+  },
+  "arcEasternElevation": {
+    "title": "Arc de Triomphe · eastern elevation",
+    "author": "ZeusUpsistos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+    "sourceWidth": 4802,
+    "sourceHeight": 3203,
+    "sourceTitle": "Arc de Triomphe - Août 2026",
+    "adaptation": "Rectified eastern elevation. Registered vertical levels to the reconstructed monument, cropped above pedestrians and street furniture, colour and contrast adjusted. The passage is masked with a neutral bleed for UV sampling on an open mesh. Relief surface depth and a normal texture were estimated from the rectified elevation.",
+    "derivativeLicense": "CC BY-SA 4.0",
+    "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1280,
+    "height": 1422,
+    "aspect": 0.90014064697609,
+    "widthMeters": 45,
+    "heightMeters": 50,
+    "uvOrigin": "bottom-left",
+    "uv": {
+      "u": "0.5 + localX / 45",
+      "v": "localZ / 50",
+      "leftJambU": 0.33755555555555555,
+      "rightJambU": 0.6624444444444444,
+      "springV": 0.4384,
+      "crownV": 0.5846,
+      "archRadiusU": 0.16244444444444445,
+      "archRadiusV": 0.1462
+    },
+    "apertureBoundary": "Below springV, omit faces with leftJambU < u < rightJambU. Above springV, omit the corresponding half ellipse. Texture pixels inside the arch are unused padding; the opening remains geometry.",
+    "asset": "arc-de-triomphe.glb",
+    "assetLicense": "CC BY-SA 4.0"
+  },
+  "notreDameWestElevation": {
+    "title": "Notre-Dame de Paris, western elevation",
+    "textures": [
+      "notre-west.jpg",
+      "notre-west-normal.jpg",
+      "notre-towers.jpg"
+    ],
+    "albedoDimensions": [
+      1740,
+      1632
+    ],
+    "normalDimensions": [
+      1160,
+      1088
+    ],
+    "physicalSizeMetres": [
+      43.5,
+      40.8
+    ],
+    "projection": "Orthographic west elevation, x = -21.75 to +21.75 m, z = 0 to 40.8 m, front at y = -63.02 m. Openings are physically cut in the two side portals and upper gallery.",
+    "author": "Chabe01",
+    "photographed": "2016-11-27",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_ouest_Cath%C3%A9drale_Notre-Dame_Paris_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Portails_fa%C3%A7ade_ouest_Cath%C3%A9drale_Notre-Dame_Paris_2.jpg"
+    ],
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "derivative": "Rectified and composited the two photographs at architectural courses, balanced the tonal range, reconstructed the pedestrian-obscured bases, removed the sky from open arcade bays, and generated a tangent-space detail normal. These derived image files retain CC BY-SA 4.0.",
+    "landmarkDetails": [
+      "Portal of the Virgin",
+      "Portal of the Last Judgement",
+      "Portal of Saint Anne",
+      "Gallery of Kings",
+      "West rose",
+      "Galerie des Chimères"
+    ],
+    "belfryAtlasDimensions": [
+      1280,
+      1128
+    ],
+    "belfryProjection": "Separate north and south UV regions on the physical piers, arch spandrels, parapet caps and individual posts. Belfry openings have thin timber baffles at the bottom and suspended bells behind them.",
+    "asset": "notre-dame.glb",
+    "assetLicense": "CC BY-SA 4.0",
+    "derivativeLicense": "CC BY-SA 4.0",
+    "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "belfryLouvres": "Six full-depth timber abat-son rows in each paired belfry opening, with photographed weathering registered to the western elevation and repeated around the other faces. Interior framing and the rear sound deflectors are reconstructed.",
+    "architecturalReference": "https://www.notredamedeparis.fr/comprendre/architecture/la-facade-occidentale/"
+  },
+  "sacreCoeurSouthPorch": {
+    "title": "Le sacre coeur – south front of the basilica",
+    "author": "Tonchino",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_sacre_coeur.jpg",
+    "sourceWidth": 2304,
+    "sourceHeight": 2598,
+    "files": [
+      "sacre-porch.jpg",
+      "sacre-porch-normal.jpg"
+    ],
+    "adaptation": "The rectified south-front photograph informed placement and proportions of the masonry. Separate surfaces and meshes reproduce the five biblical scenes, bronze doors, cupolas, upper dedication and gable birds. The linked credits identify the sources and adaptations for these details.",
+    "architecturalReference": "https://www.sacre-coeur-montmartre.com/decouvrir/patrimoine-et-art-sacre/lentree-et-sa-facade/",
+    "asset": "sacre-coeur.glb",
+    "assetLicense": "CC BY-SA 3.0",
+    "derivativeLicense": "CC BY-SA 3.0",
+    "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "geometrySurvey": {
+      "surfaceModel": "IGN LiDAR HD MNH, roof sections sampled at 0.5 m",
+      "source": "https://geoservices.ign.fr/lidarhd",
+      "license": "Licence Ouverte 2.0",
+      "groundSurvey": "IGN RGE ALTI and BD ORTHO, OpenStreetMap stairways and terraces",
+      "parkReference": "https://www.paris.fr/lieux/square-louise-michel-1762"
+    },
+    "facadeDetails": {
+      "entranceVaultsAndThreePortals": "/models/sacre-narthex-credits.json",
+      "upperBiblicalReliefs": "/models/sacre-upper-reliefs-credits.json",
+      "christNicheAndDedication": "/models/sacre-tabernacle-credits.json",
+      "chapelGlass": "https://www.sacre-coeur-montmartre.com/decouvrir/patrimoine-et-art-sacre/les-vitraux/"
+    }
+  },
+  "garnierSouthElevation": {
+    "title": "Palais Garnier · principal façade",
+    "author": "Chabe01 and Guillaume Baviere",
+    "sourceTitle": "Façade principale Palais Garnier Paris 4, Façade principale Palais Garnier Paris 1, and Principal facade of the Opéra Garnier (24700307694)",
+    "source": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_principale_Palais_Garnier_Paris_4.jpg",
+    "sources": [
+      {
+        "title": "Façade principale Palais Garnier Paris 4.jpg",
+        "author": "Chabe01",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_principale_Palais_Garnier_Paris_4.jpg",
+        "sourceWidth": 5184,
+        "sourceHeight": 3456,
+        "use": "Principal façade, entablature and statuary"
+      },
+      {
+        "title": "Façade principale Palais Garnier Paris 1.jpg",
+        "author": "Chabe01",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_principale_Palais_Garnier_Paris_1.jpg",
+        "sourceWidth": 5184,
+        "sourceHeight": 3456,
+        "use": "Alternate view used to remove the foreground lamp from the colonnade"
+      },
+      {
+        "title": "Principal facade of the Opéra Garnier (24700307694).jpg",
+        "author": "Guillaume Baviere from Uppsala, Sweden",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Principal_facade_of_the_Op%C3%A9ra_Garnier_(24700307694).jpg",
+        "sourceWidth": 4348,
+        "sourceHeight": 2900,
+        "use": "Ground-level arcade, iron grilles and carved allegories"
+      }
+    ],
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "derivativeLicense": "CC BY-SA 4.0",
+    "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Three licensed photographs were perspective-rectified and registered at individual storeys. Adjacent views replaced obstructing street furniture. The entrance grilles and bottom courses were repaired from unobstructed adjoining bays. The gold and stone relief profiles, material-response maps, surface normals and isolated rooftop statuary were derived from the registered elevations. The UV-mapped mesh is an architectural reconstruction.",
+    "width": 2048,
+    "height": 1245,
+    "widthMeters": 74,
+    "heightMeters": 45,
+    "uvOrigin": "bottom-left",
+    "uv": {
+      "u": "0.5 + localX / 74",
+      "v": "localZ / 45"
+    },
+    "assets": [
+      "garnier-south.jpg",
+      "garnier-south-surface.jpg",
+      "garnier-south-normal.jpg",
+      "garnier-south-depth.png"
+    ],
+    "asset": "garnier.glb",
+    "assetLicense": "CC BY-SA 4.0"
+  },
+  "arcWesternElevation": {
+    "title": "Arc de Triomphe, avenue de la Grande-Armée elevation",
+    "author": "Pierre Camateros",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_(Place_Charles_de_Gaulle,_Paris).jpg",
+    "adaptation": "Perspective and architectural-course rectification, open arch mask, tonal balance and crop above the pavement. The derived texture retains CC BY-SA 3.0.",
+    "asset": "arc-de-triomphe.glb"
+  },
+  "arcCofferedVault": {
+    "title": "Arc de Triomphe vault rosette",
+    "author": "Julian Lupyan",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:West_Low_Angle_of_Arc_de_Triomphe,_Paris.jpg",
+    "adaptation": "Cropped one carved coffer boss, rectified and balanced exposure.",
+    "asset": "arc-de-triomphe.glb"
+  },
+  "arcSmallArches": {
+    "title": "Arc de Triomphe, reliefs on the small arches",
+    "author": "Photographs by Pinacotecus",
+    "license": "Public domain, released worldwide by the photographer",
+    "sources": [
+      {
+        "work": "Battle of Austerlitz, avenue de Wagram",
+        "sculptor": "Théodore Gechter",
+        "url": "https://commons.wikimedia.org/wiki/File:Paris_Arc_de_Triomphe_Bataille_d%27Austerlitz.jpg"
+      },
+      {
+        "work": "Battle of Jemappes, avenue Kléber",
+        "sculptor": "Carlo Marochetti",
+        "url": "https://commons.wikimedia.org/wiki/File:Paris_Arc_de_Triomphe_Bataille_de_Jemmappes.jpg"
+      }
+    ],
+    "adaptation": "Combined two complete straight-on relief photographs into an atlas, balanced color and generated low-profile surface relief.",
+    "asset": "arc-de-triomphe.glb"
+  },
+  "notreDameTranseptRose": {
+    "title": "Notre-Dame de Paris south transept",
+    "author": "Ali Sabbagh",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+    "adaptation": "Independently registered the transept rose and gable masonry, excluding foliage and sky.",
+    "asset": "notre-dame.glb"
+  },
+  "notreDameTranseptPortals": {
+    "title": "Saint Stephen and cloister portals, Notre-Dame de Paris",
+    "texture": "notre-transept-portals.jpg",
+    "sources": [
+      {
+        "title": "Portail du transept sud, partie centrale, MH0014092",
+        "author": "Séraphin-Médéric Mieusement",
+        "collection": "Ministère de la Culture, Médiathèque de l’architecture et du patrimoine",
+        "year": 1892,
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_-_Portail_du_transept_sud%2C_partie_centrale_-_Paris_04_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_APMH00014092.jpg"
+      },
+      {
+        "title": "Notre Dame Paris portail du Cloître tympan",
+        "author": "Jebulon",
+        "year": 2010,
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Notre_Dame_Paris_portail_du_Clo%C3%AEtre_tympan.jpg"
+      }
+    ],
+    "adaptation": "Cropped the two original reliefs to physically recessed Gothic profiles. Added limestone and timber hues to the historic monochrome photograph of Saint Stephen.",
+    "asset": "notre-dame.glb"
+  },
+  "physicalMaterials": {
+    "title": "Paris architectural surface library",
+    "assets": "models/surfaces/",
+    "credit": "Original deterministic material maps by Paris Atlas, with CC0 photographic microstructure from Poly Haven.",
+    "sources": [
+      {
+        "title": "White Plaster Rough 01",
+        "url": "https://polyhaven.com/a/white_plaster_rough_01",
+        "use": "Photographed pores, roughness and surface normals combined with staggered ashlar, tooling and travertine."
+      },
+      {
+        "title": "Marble 01",
+        "url": "https://polyhaven.com/a/marble_01",
+        "use": "Mineral variation sampled and combined with authored granite and porphyry crystals."
+      },
+      {
+        "title": "Asphalt 04",
+        "url": "https://polyhaven.com/a/asphalt_04",
+        "use": "Road surface scans sampled from the project street-surface library for the bridge deck."
+      }
+    ],
+    "license": "CC0 for the listed Poly Haven source scans",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Baked sRGB albedo, tangent-space micro-normal and packed roughness/metalness on 33 world-scale finishes, including painted puddled iron, patinated bronze, gilded leaf, zinc sheet, glass, lead, timber and water. Shared across all models."
+  },
+  "invalidesSouthElevation": {
+    "title": "Golden Dome of Les Invalides in Paris",
+    "author": "Travel with Lenses",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/golden-dome-of-les-invalides-in-paris-30638627/",
+    "adaptation": "The actual south elevation, central pediment, upper drum arcade, and one gilded dome trophy bay were cropped, rectified and mapped to shaped three-dimensional surfaces. Foliage-obscured lower shaft bases were reconstructed. The trophy bay repeats around the dome.",
+    "asset": "invalides.glb"
+  },
+  "pantheonWestPediment": {
+    "title": "Pantheon of Paris 007",
+    "author": "Moonik",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG",
+    "sourceWidth": 3704,
+    "sourceHeight": 2780,
+    "adaptation": "End panels of the west inscription frieze were rectified from Moonik's photograph and mapped onto the carved architectural frame.",
+    "asset": "pantheon.glb",
+    "derivativeLicense": "CC BY-SA 3.0",
+    "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "hotelDeVilleElevation": {
+    "asset": "hotel-de-ville.glb",
+    "author": "Julian Lupyan",
+    "title": "Hôtel de Ville, Paris, France",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Ville,_Paris,_France.jpg",
+    "adaptation": "Cropped and rebalanced the projecting central elevation, reconstructed three dimensional roof slopes, and generated a surface map for masonry ornament."
+  },
+  "orsayClockPavilions": {
+    "asset": "orsay.glb",
+    "author": "Sanchezn",
+    "title": "MuseeDOrsay",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "derivativeLicense": "CC BY-SA 3.0",
+    "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:MuseeDOrsay.jpg",
+    "adaptation": "Cropped and color-adjusted details of the photographed north elevation for its clock pavilions, friezes and mapped relief geometry."
+  },
+  "concordeObelisk": {
+    "asset": "concorde.glb",
+    "author": "Jebulon",
+    "title": "Obélisque Louqsor Concorde a",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ob%C3%A9lisque_Louqsor_Concorde_a.jpg",
+    "adaptation": "Rectified the western hieroglyphic shaft and French dedicatory panel. The shaft projection is repeated on secondary faces. Generated incised relief and microsurface response."
+  },
+  "placeVendome": {
+    "layout": "The square-facing walls and street returns follow the packaged IGN footprints. Street numbers use the Base Adresse Nationale and Ville de Paris address records. Mapped shop locations help distinguish retailers that share an address.",
+    "architecture": "Original geometry and relief textures based on the street elevations of the hôtels particuliers. The showcases, jewellery and window dressing are original reconstructions.",
+    "sources": [
+      {
+        "title": "Commission du Vieux Paris, elevation of the Hôtel d’Évreux",
+        "url": "https://cdn.paris.fr/paris/2020/09/30/b04d599e6edb27cc5c226a801e44b405.pdf"
+      },
+      {
+        "title": "Musée Carnavalet, Place Vendôme façade",
+        "url": "https://www.parismuseescollections.paris.fr/en/node/752496"
+      },
+      {
+        "title": "Schréder, lighting of Place Vendôme",
+        "url": "https://fr.schreder.com/fr/projets/schreder-place-vendome-paris"
+      },
+      {
+        "title": "Ritz Paris, Place Vendôme",
+        "url": "https://www.ritzparis.com/fr/univers-ritz/hotel-mythique"
+      },
+      {
+        "title": "Chaumet, 12 Vendôme",
+        "url": "https://www.chaumet.com/fr-fr/pages/our-maison-12-place-vendome"
+      },
+      {
+        "title": "CHANEL, 18 place Vendôme",
+        "url": "https://www.chanel.com/fr/joaillerie/18-place-vendome/"
+      },
+      {
+        "title": "Boucheron, Hôtel de Nocé at no. 26",
+        "url": "https://www.boucheron.com/int_en/our-maison/the-family-spirit/welcome-to-the-maison"
+      }
+    ]
+  },
+  "vendomeBronze": {
+    "asset": "vendome.glb",
+    "sources": [
+      {
+        "author": "Anonymous / Paris Musées, Musée Carnavalet",
+        "title": "Bas reliefs sculpté à la base de la colonne Vendôme, PH42081",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bas_reliefs_sculpt%C3%A9_%C3%A0_la_base_de_la_colonne_Vend%C3%B4me,_place_Vend%C3%B4me,_1er_arrondissement,_Paris,_PH42081.jpg"
+      },
+      {
+        "author": "Tangopaso",
+        "title": "Colonne Vendôme closeup",
+        "license": "Public domain, released by the photographer",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Colonne_Vend%C3%B4me_closeup.jpg"
+      }
+    ],
+    "adaptation": "The historic monochrome trophies panel was restored to a bronze color response. Three photographed campaign bands are sampled along 22 helical turns. Each turn uses repeated relief samples. The fence, imperial dedication, square belvedere, scaled dome and crowning statue are original modelled interpretations."
+  },
+  "bastilleSculpture": {
+    "asset": "bastille.glb",
+    "author": "Marie-Lan Nguyen / Wikimedia Commons",
+    "title": "Genius of Liberty Dumont July Column",
+    "license": "Public domain, released by the photographer",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Genius_of_Liberty_Dumont_July_Column.jpg",
+    "adaptation": "Isolated the sculpture, reconstructed a closed relief volume from the measured image silhouette, and projected the photographed gilding onto the front. The reverse is estimated."
+  },
+  "madeleineSouthElevation": [
+    {
+      "title": "Façade fronton madeleine Paris",
+      "author": "Jebulon",
+      "source": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_fronton_madeleine_Paris.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptation": "Cropped and color-adjusted south pediment and inscription; sampled for geometric relief."
+    },
+    {
+      "title": "Église de la Madeleine – La porte de bronze",
+      "author": "Ladislav Luppa",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_la_Madeleine_-_La_porte_de_bronze.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "adaptation": "Two bronze relief panels cropped, perspective-corrected, color-balanced and assembled into the door atlas; adapted door atlas CC BY-SA 4.0."
+    },
+    {
+      "title": "Eglise de la Madeleine 1215",
+      "author": "Michel wal",
+      "source": "https://commons.wikimedia.org/wiki/File:Eglise_de_la_Madeleine_1215.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "adaptation": "Two bronze relief panels cropped, perspective-corrected, color-balanced and assembled into the door atlas; adapted door atlas CC BY-SA 4.0."
+    }
+  ],
+  "publicSpaceKit": {
+    "streetFurniture": "Original Blender models of bentwood café chairs, cast-iron pedestal tables, fabric parasols, bicycle hoops and two locked city bicycles. The furnishings share a packed material atlas and have lower-detail meshes for distant views. Surveyed venue and rack positions anchor representative arrangements.",
+    "geometry": "Original meter-scale meshes authored in Blender. Place Monge uses the mapped circular four-metre basin and a photographed twin-bowl fountain. At Opéra the mapped station stair axes drive the balustrades and the street-level optical view into the steps. The Wallace caryatids, Dervaux markers, newspaper kiosks, Morris columns and three market displays are representative reusable models.",
+    "materials": "Packed albedo, tangent-space normal and roughness/metallic atlas. Includes original printed matter and textiles, original procedural produce finishes, and surface grain from the existing landmark finish library. Reference photographs informed geometry only.",
+    "references": [
+      {
+        "subject": "Fontaine de la place Monge",
+        "author": "Moonik",
+        "url": "https://commons.wikimedia.org/wiki/File:Fontaine_de_la_place_Monge_%C3%A0_Paris.jpg"
+      },
+      {
+        "subject": "Accès Opéra, place de l’Opéra",
+        "author": "Chabe01",
+        "url": "https://commons.wikimedia.org/wiki/File:Acc%C3%A8s_Station_M%C3%A9tro_Op%C3%A9ra_Place_Op%C3%A9ra_-_Paris_II_(FR75)_-_2022-01-16_-_2.jpg"
+      },
+      {
+        "subject": "Fontaine Wallace, Pont-Neuf",
+        "url": "https://commons.wikimedia.org/wiki/File:Font_Wallace_Grd_Pont_Neuf.jpg"
+      }
+    ]
+  },
+  "republiqueMonument": {
+    "name": "Monument à la République",
+    "artists": "Léopold Morice (sculpture) and Charles Morice (architecture), inaugurated 14 July 1883.",
+    "blenderSource": "blender/republique.py",
+    "scale": "25 metres including the 9.5-metre bronze allegory above a 15.5-metre pedestal.",
+    "method": "Editable volumetric reconstruction from photographs and the recorded 25-metre elevation. The casting, stone figures, children, lion, ballot urn, cartouches and mouldings are hand modeled. Each of the twelve dated bronze panels has its own rectified photograph, normal map and estimated shallow relief.",
+    "siteReference": "https://www.paris.fr/pages/1-lieu-3-histoires-la-place-de-la-republique-33595",
+    "listedMonument": "https://pop.culture.gouv.fr/notice/merimee/PA75030005",
+    "imageCredits": [
+      {
+        "credit": "CC0 Paris Musées / Musée Carnavalet – Histoire de Paris. François Ernest Bure after Charles Louis Michelez, L’Univers illustré, Fête nationale du 14 juillet, inventory 2023.0.150.",
+        "use": "Archival elevation used as a proportional reference for the sculpture.",
+        "manifest": "https://apicollections.parismusees.paris.fr/iiif/320281719/manifest",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "credit": "Jebulon, Lion République.jpg, Wikimedia Commons (CC0).",
+        "use": "Traced lion, urn and bronze cartouche. The photograph was adapted for the lion material.",
+        "url": "https://commons.wikimedia.org/wiki/File:Lion_R%C3%A9publique.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "credit": "Romainbehar, Statue de la République, Wikimedia Commons (CC0).",
+        "use": "Contemporary reference for Marianne. Facial detail was registered, tone-matched and baked into the portrait material.",
+        "url": "https://commons.wikimedia.org/wiki/File:Paris_3e_-_Place_de_la_R%C3%A9publique_-_Monument_%C3%A0_la_R%C3%A9publique_-_Statue_de_la_R%C3%A9publique.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "reliefCredits": "/models/republique-reliefs-credits.json",
+    "monumentInventory": "https://anosgrandshommes.musee-orsay.fr/index.php/Detail/objects/5561/view/pdf/export_format/_pdf_ca_objects_summary",
+    "square": "TVK, Place de la République (2013). Slab sizes, the 23 × 12 metre water mirror, circular basin, terraces, café pavilion and timber seating follow the architects’ documents and are registered to the local survey.",
+    "squareReference": "https://republique.tvk.fr/wp-content/uploads/2019/06/TVK_DP_Republique-FR-WEB.pdf",
+    "streetReferences": [
+      "Apur, République project study. Station entrances and Davioud's Magasins Réunis elevation. https://www.apur.org/sites/default/files/documents/republique_proj.pdf",
+      "Selux, Place de la République. Slender contemporary lighting masts. https://www.selux.com/ned/en/cases/place-de-la-republique-paris-france",
+      "Caserne Vérines. The guardhouse, pediment and façade rhythm are reconstructed on the IGN parcel. https://paris1900.lartnouveau.com/paris10/place_de_la_republique.htm"
+    ]
+  },
+  "patchworkGlazing": {
+    "asset": "patchwork-opera.glb / street glazing",
+    "author": "immergis, via Panoramax",
+    "license": "Etalab Open Licence 2.0",
+    "licenseUrl": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+    "use": "Rectified from street-level photographs. Exposure balanced, foreground obstructions trimmed. Printed curtain combines original fabric folds and unobscured photographed Patchwork wordmark. An additional crop of the opposite street wall was mirrored and tinted for the neighbouring retail glass.",
+    "sources": {
+      "left-curtain.jpg": [
+        {
+          "capture": "2025-07-21",
+          "producer": "immergis",
+          "license": "etalab-2.0",
+          "source": "https://api.panoramax.xyz/api/collections/131d48f7-16d7-4a94-bc5d-53a1dd87aa11/items/fe7dff4f-1b0e-4894-9101-3b36ee5bdbd6"
+        }
+      ],
+      "central-glazing.jpg": [
+        {
+          "capture": "2024-06-25",
+          "producer": "immergis",
+          "license": "etalab-2.0",
+          "source": "https://api.panoramax.xyz/api/collections/dd8a28ba-5719-4737-a190-ed5267f1379f/items/109a5832-4472-4f27-9c99-cc5a599d5975"
+        }
+      ],
+      "right-branded-curtain.jpg": [
+        {
+          "capture": "2024-06-25",
+          "producer": "immergis",
+          "license": "etalab-2.0",
+          "source": "https://api.panoramax.xyz/api/collections/dd8a28ba-5719-4737-a190-ed5267f1379f/items/a57139bf-d530-4c76-8664-1bdf74822910"
+        },
+        {
+          "capture": "2025-07-21",
+          "producer": "immergis",
+          "license": "etalab-2.0",
+          "source": "https://api.panoramax.xyz/api/collections/131d48f7-16d7-4a94-bc5d-53a1dd87aa11/items/dba832bf-2151-400f-8a52-ad6e4343631f"
+        },
+        {
+          "capture": "2025-07-21",
+          "producer": "immergis",
+          "license": "etalab-2.0",
+          "source": "https://api.panoramax.xyz/api/collections/131d48f7-16d7-4a94-bc5d-53a1dd87aa11/items/fe7dff4f-1b0e-4894-9101-3b36ee5bdbd6"
+        }
+      ],
+      "reflected-facing-wall": [
+        {
+          "capture": "2025-07-21",
+          "producer": "immergis",
+          "license": "etalab-2.0",
+          "source": "https://api.panoramax.xyz/api/collections/131d48f7-16d7-4a94-bc5d-53a1dd87aa11/items/dba832bf-2151-400f-8a52-ad6e4343631f"
+        }
+      ]
+    }
+  },
+  "pantheonArchitecture": {
+    "asset": "pantheon.glb",
+    "references": [
+      {
+        "title": "Centre des monuments nationaux, Dossier enseignant Panthéon",
+        "url": "https://www.paris-pantheon.fr/var/cmn_inter/storage/original/application/a8dc078f6bce60fa9867ae49ef72562b.pdf",
+        "use": "Ground plan, entrance order and principal dimensions."
+      },
+      {
+        "title": "Jean Rondelet, Mémoire historique sur le dôme du Panthéon français",
+        "url": "https://cnum.cnam.fr/pgi/redir.php?ident=4LA48&onglet=c",
+        "use": "Peristyle and cupola proportions."
+      },
+      {
+        "title": "ETH Zürich, Baugeschichte II, Barock/Klassizismus, pp. 107–108",
+        "url": "https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Lehrveranstaltungen/Vorlesungen/2025_FS/baugeschichte-ii/28_BarockKlassizismus_compressed.pdf",
+        "use": "Pronaos vault and ceiling geometry."
+      },
+      {
+        "title": "Ville de Paris, Les Monumentales, Place du Panthéon, September 2018",
+        "url": "https://cdn.paris.fr/presse/2020/03/23/6b854628981bc3d17130edff815af3a1.pdf",
+        "use": "Side elevation, grilles, frieze and balustrades."
+      }
+    ],
+    "porticoSculptures": {
+      "creditFile": "/models/pantheon-reliefs-credits.json",
+      "description": "Five separate reliefs and their festoons. The image credits, adaptations and derivative licence are listed by sculpture in the accompanying file."
+    },
+    "surfaces": [
+      {
+        "title": "Fronton Panthéon Paris 2016-12-03",
+        "author": "Charly Bernard (Chabe01)",
+        "source": "https://commons.wikimedia.org/wiki/File:Fronton_Panth%C3%A9on_Paris_2016-12-03.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "derivativeLicense": "CC BY-SA 4.0",
+        "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Rectified photograph and derived normal map registered to an original depth reconstruction of the composition by David d’Angers."
+      },
+      {
+        "title": "Panthéon, façade nord, détail",
+        "author": "Priscille Leroy",
+        "source": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on,_fa%C3%A7ade_nord,_d%C3%A9tail.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "derivativeLicense": "CC BY-SA 3.0",
+        "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "adaptation": "Rectified and colour-neutralized limestone festoon surface projected onto modelled carvings."
+      },
+      {
+        "title": "Panthéon door, Paris 2014",
+        "author": "Dennis G. Jarvis",
+        "source": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_door,_Paris_2014.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "adaptation": "Perspective-corrected central bronze door leaves, central laurel frieze and console face, sampled for colour, relief and normal maps. Adapted great-door maps CC BY-SA 2.0; shared portal-carving atlas CC BY-SA 3.0.",
+        "copyright": "© Dennis G. Jarvis",
+        "derivativeLicense": "CC BY-SA 2.0",
+        "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "adaptedImages": [
+          "pantheon-great-door-albedo.jpg",
+          "pantheon-great-door-normal.jpg",
+          "pantheon-great-door-orm.jpg",
+          "pantheon-great-door-height.png"
+        ],
+        "sharedCarvingImages": [
+          "pantheon-portal-carving-albedo.jpg",
+          "pantheon-portal-carving-normal.jpg"
+        ],
+        "sharedCarvingDerivativeLicense": "CC BY-SA 3.0",
+        "sharedCarvingDerivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "title": "Détail du Panthéon en mars 2014 2",
+        "author": "Lionel Allorge",
+        "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9tail_du_Panth%C3%A9on_en_mars_2014_2.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "adaptation": "Perspective-corrected side door leaves with reconstructed lower edge concealed by a fence, side laurel frieze and jamb tooling. Adapted palm-door maps and shared portal-carving atlas CC BY-SA 3.0.",
+        "copyright": "© Lionel Allorge",
+        "derivativeLicense": "CC BY-SA 3.0",
+        "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "adaptedImages": [
+          "pantheon-palm-door-albedo.jpg",
+          "pantheon-palm-door-normal.jpg",
+          "pantheon-palm-door-orm.jpg",
+          "pantheon-palm-door-height.png",
+          "pantheon-palm-door-openwork.png"
+        ],
+        "sharedCarvingImages": [
+          "pantheon-portal-carving-albedo.jpg",
+          "pantheon-portal-carving-normal.jpg"
+        ],
+        "sharedCarvingDerivativeLicense": "CC BY-SA 3.0",
+        "sharedCarvingDerivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "fontaineDesInnocents": {
+    "geometry": "Original procedural reconstruction by Paris Atlas. Fontaine des Innocents, place Joachim-du-Bellay. Reference photographs informed the shape and are not embedded in the model.",
+    "registration": "IGN ORTHOIMAGERY.ORTHOPHOTOS tile -1_-1, 1 m/px. Measured centre (-306.3,-449.8) and basin radius about 8.6 m. Architectural heights and sculptural detail reconstructed from proportions. Mérimée PA00085805 identifies the site.",
+    "sources": [
+      {
+        "author": "Ministère de la Culture",
+        "title": "Fontaine des Innocents, PA00085805",
+        "url": "https://pop.culture.gouv.fr/notice/merimee/PA00085805"
+      },
+      {
+        "author": "Ville de Paris, Henri Garat",
+        "title": "Vue après restauration, juin 2024",
+        "url": "https://www.paris.fr/pages/la-fontaine-des-innocents-est-l-une-des-plus-anciennes-de-la-capitale-26746"
+      },
+      {
+        "author": "Ville de Paris",
+        "title": "Restauration de la Fontaine des Innocents, dossier de presse",
+        "url": "https://cdn.paris.fr/presse/2024/03/08/b2e75c1b3dce9f9cd6a166a41598a330.pdf"
+      }
+    ]
+  },
+  "carrouselParterre": {
+    "geometry": "Two masonry bands, clipped hedges and a glazed square. The garden footprint follows the municipal curb ring, IGN orthophoto tile -2_-1 and the photograph of the Carrousel roundabout west of the pyramid. Heights use photographic proportion.",
+    "texture": "Locally generated leaf pigment; tools/build_louvre_hedge.py.",
+    "source": "Panoramax, immergis, 8 May 2025, Etalab Open Licence 2.0",
+    "url": "https://explore.panoramax.fr/#focus=pic&pic=4d00fdf8-6aff-4802-9d60-79f1edc66bc6",
+    "licenceUrl": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/"
+  },
+  "concordeFountains": {
+    "asset": "concorde.glb",
+    "geography": "Registered to the two water polygons in public/data/chunks/-5_-2.json and -5_-3.json. Terrain elevations refer to public/data/terrain.json.",
+    "reference": "Place de la Concorde, Paris March 2007",
+    "author": "Alexandre Duret-Lutz",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Place_de_la_Concorde,_Paris_March_2007.jpg",
+    "localReference": "panoramas/concorde.webp",
+    "use": "Visual study of the southern Fontaine des Mers for the cast-iron basins, sculptural groups, gilded scrollwork, limestone coping and inward jets. Original procedural meshes depict both southern and northern installations."
+  }
+}
