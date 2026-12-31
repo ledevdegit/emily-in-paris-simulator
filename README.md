@@ -11,7 +11,13 @@ Un petit jeu web statique qui fusionne l’exploration de Paris et le métro dan
 - À l’arrêt, appuie sur **E** ou clique sur **Descendre** pour continuer l’exploration à pied.
 - Le **mode économie** réduit la fréquence d’affichage pour les petits PC.
 
-L’application n’utilise ni 3D, ni bibliothèque externe, ni tuile de carte. Le plan, les distances et les temps sont simplifiés et indicatifs ; ce n’est pas un plan officiel du réseau.
+L’application n’utilise ni 3D, ni bibliothèque externe, ni tuile de carte. Le plan reste schématique et les temps sont indicatifs ; ce n’est pas un plan officiel du réseau.
+
+## Données et licences
+
+Le réseau utilise les stations, positions, lignes et routes publiques récupérées depuis le simulateur de métro, avec attribution **Île-de-France Mobilités / OpenStreetMap — ODbL 1.0**. Les monuments et gares sont issus des coordonnées publiques de Paris Atlas. Les scripts minifiés et les assets des sites ne sont pas copiés.
+
+Consulte [DATA_SOURCES.md](DATA_SOURCES.md) pour les sources et licences détaillées.
 
 ## Lancer le jeu
 

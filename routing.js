@@ -1,4 +1,4 @@
-import { places, stations, metroLines, walkingEdges } from './data.js';
+import { places, stations, metroLines, metroRoutes, walkingEdges } from './data.js';
 
 const placeById = new Map(places.map((place) => [place.id, place]));
 const stationById = new Map(Object.entries(stations).map(([id, station]) => [id, station]));
@@ -69,26 +69,26 @@ function addMetroEdge(from, to, edge) {
   metroGraph.get(from).push({ to, ...edge });
 }
 
-for (const line of metroLines) {
-  for (let index = 0; index < line.stations.length - 1; index += 1) {
-    const fromStation = line.stations[index];
-    const toStation = line.stations[index + 1];
+for (const route of metroRoutes) {
+  for (let index = 0; index < route.stations.length - 1; index += 1) {
+    const fromStation = route.stations[index];
+    const toStation = route.stations[index + 1];
     const from = stations[fromStation];
     const to = stations[toStation];
     if (!from || !to) continue;
     const minutes = Math.max(1, Math.round((distanceBetween(from, to) / 28) * 60));
-    const fromState = `${fromStation}|${line.id}`;
-    const toState = `${toStation}|${line.id}`;
-    addMetroEdge(fromState, toState, { type: 'ride', line: line.id, fromStation, toStation, minutes });
-    addMetroEdge(toState, fromState, { type: 'ride', line: line.id, fromStation: toStation, toStation: fromStation, minutes });
+    const fromState = `${fromStation}|${route.line}`;
+    const toState = `${toStation}|${route.line}`;
+    addMetroEdge(fromState, toState, { type: 'ride', line: route.line, fromStation, toStation, minutes });
+    addMetroEdge(toState, fromState, { type: 'ride', line: route.line, fromStation: toStation, toStation: fromStation, minutes });
   }
 }
 
 const linesByStation = new Map();
-for (const line of metroLines) {
-  for (const stationId of line.stations) {
+for (const route of metroRoutes) {
+  for (const stationId of route.stations) {
     if (!linesByStation.has(stationId)) linesByStation.set(stationId, new Set());
-    linesByStation.get(stationId).add(line.id);
+    linesByStation.get(stationId).add(route.line);
   }
 }
 

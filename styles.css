@@ -509,6 +509,10 @@ input:focus-visible,
   font-size: 11px;
 }
 
+.footer a {
+  color: var(--green);
+}
+
 .lite .panel,
 .lite .map-card {
   box-shadow: none;
