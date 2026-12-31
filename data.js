@@ -187,1607 +187,1928 @@ export const stations = {
   "abbesses": {
     "name": "Abbesses",
     "x": 469.9,
-    "y": 218.8
+    "y": 218.8,
+    "group": 71432
   },
   "aime-cesaire": {
     "name": "Aimé Césaire",
     "x": 542.2,
-    "y": 154.1
+    "y": 154.1,
+    "group": 72491
   },
   "alexandre-dumas": {
     "name": "Alexandre Dumas",
     "x": 573.0,
-    "y": 297.0
+    "y": 297.0,
+    "group": 71728
   },
   "alma-marceau": {
     "name": "Alma-Marceau",
     "x": 402.7,
-    "y": 273.4
+    "y": 273.4,
+    "group": 71290
   },
   "alesia": {
     "name": "Alésia",
     "x": 450.3,
-    "y": 374.2
+    "y": 374.2,
+    "group": 71030
   },
   "anatole-france": {
     "name": "Anatole France",
     "x": 373.7,
-    "y": 198.2
+    "y": 198.2,
+    "group": 71519
   },
   "anvers": {
     "name": "Anvers",
     "x": 482.1,
-    "y": 223.3
+    "y": 223.3,
+    "group": 71419
   },
   "argentine": {
     "name": "Argentine",
     "x": 383.0,
-    "y": 244.3
+    "y": 244.3,
+    "group": 71348
   },
   "arts-et-metiers": {
     "name": "Arts et Métiers",
     "x": 504.0,
-    "y": 271.5
+    "y": 271.5,
+    "group": 71293
   },
   "asnieres-gennevilliers-les-courtilles": {
     "name": "Asnières – Gennevilliers – Les Courtilles",
     "x": 372.1,
-    "y": 91.6
+    "y": 91.6,
+    "group": 72286
   },
   "assemblee-nationale": {
     "name": "Assemblée Nationale",
     "x": 439.1,
-    "y": 284.4
+    "y": 284.4,
+    "group": 73642
   },
   "aubervilliers-pantin-quatre-chemins": {
     "name": "Aubervilliers Pantin – Quatre Chemins",
     "x": 568.5,
-    "y": 165.9
+    "y": 165.9,
+    "group": 72460
   },
   "avenue-emile-zola": {
     "name": "Avenue Émile Zola",
     "x": 391.8,
-    "y": 322.4
+    "y": 322.4,
+    "group": 71158
   },
   "avron": {
     "name": "Avron",
     "x": 579.0,
-    "y": 308.9
+    "y": 308.9,
+    "group": 71697
   },
   "aeroport-dorly": {
     "name": "Aéroport d’Orly",
     "x": 514.7,
-    "y": 650.0
+    "y": 650.0,
+    "group": 63284
   },
   "bagneux-lucie-aubrac": {
     "name": "Bagneux – Lucie Aubrac",
     "x": 433.7,
-    "y": 441.9
+    "y": 441.9,
+    "group": 483315
   },
   "balard": {
     "name": "Balard",
     "x": 361.5,
-    "y": 351.9
+    "y": 351.9,
+    "group": 71073
   },
   "barbara": {
     "name": "Barbara",
     "x": 432.6,
-    "y": 425.1
+    "y": 425.1,
+    "group": 70441
   },
   "barbes-rochechouart": {
     "name": "Barbès-Rochechouart",
     "x": 492.0,
-    "y": 221.5
+    "y": 221.5,
+    "group": 71426
   },
   "basilique-de-saint-denis": {
     "name": "Basilique de Saint-Denis",
     "x": 508.8,
-    "y": 75.0
+    "y": 75.0,
+    "group": 72326
   },
   "bastille": {
     "name": "Bastille",
     "x": 526.3,
-    "y": 306.0
+    "y": 306.0,
+    "group": 463564
   },
   "bel-air": {
     "name": "Bel-Air",
     "x": 584.3,
-    "y": 338.0
+    "y": 338.0,
+    "group": 73650
   },
   "belleville": {
     "name": "Belleville",
     "x": 540.2,
-    "y": 253.3
+    "y": 253.3,
+    "group": 71853
   },
   "bercy": {
     "name": "Bercy",
     "x": 545.8,
-    "y": 341.1
+    "y": 341.1,
+    "group": 71607
   },
   "bibliotheque-francois-mitterrand": {
     "name": "Bibliothèque François Mitterrand",
     "x": 540.2,
-    "y": 369.5
+    "y": 369.5,
+    "group": 71572
   },
   "billancourt": {
     "name": "Billancourt",
     "x": 287.2,
-    "y": 364.4
+    "y": 364.4,
+    "group": 71034
   },
   "bir-hakeim": {
     "name": "Bir-Hakeim",
     "x": 381.5,
-    "y": 303.3
+    "y": 303.3,
+    "group": 473829
   },
   "blanche": {
     "name": "Blanche",
     "x": 461.6,
-    "y": 221.7
+    "y": 221.7,
+    "group": 71420
   },
   "bobigny-pablo-picasso": {
     "name": "Bobigny – Pablo Picasso",
     "x": 672.1,
-    "y": 158.8
+    "y": 158.8,
+    "group": 72486
   },
   "bobigny-pantin-raymond-queneau": {
     "name": "Bobigny-Pantin – Raymond Queneau",
     "x": 628.7,
-    "y": 188.9
+    "y": 188.9,
+    "group": 72039
   },
   "boissiere": {
     "name": "Boissière",
     "x": 382.8,
-    "y": 267.3
+    "y": 267.3,
+    "group": 71301
   },
   "bolivar": {
     "name": "Bolivar",
     "x": 536.3,
-    "y": 229.6
+    "y": 229.6,
+    "group": 71920
   },
   "bonne-nouvelle": {
     "name": "Bonne Nouvelle",
     "x": 489.0,
-    "y": 257.4
+    "y": 257.4,
+    "group": 71320
   },
   "botzaris": {
     "name": "Botzaris",
     "x": 561.9,
-    "y": 232.9
+    "y": 232.9,
+    "group": 71906
   },
   "boucicaut": {
     "name": "Boucicaut",
     "x": 379.0,
-    "y": 338.7
+    "y": 338.7,
+    "group": 412992
   },
   "boulogne-jean-jaures": {
     "name": "Boulogne – Jean Jaurès",
     "x": 289.8,
-    "y": 336.1
+    "y": 336.1,
+    "group": 71147
   },
   "boulogne-pont-de-saint-cloud": {
     "name": "Boulogne – Pont de Saint-Cloud",
     "x": 271.0,
-    "y": 339.6
+    "y": 339.6,
+    "group": 70721
   },
   "bourse": {
     "name": "Bourse",
     "x": 476.1,
-    "y": 262.7
+    "y": 262.7,
+    "group": 73635
   },
   "brochant": {
     "name": "Brochant",
     "x": 437.6,
-    "y": 202.3
+    "y": 202.3,
+    "group": 73661
   },
   "breguet-sabin": {
     "name": "Bréguet-Sabin",
     "x": 528.5,
-    "y": 297.2
+    "y": 297.2,
+    "group": 73621
   },
   "buttes-chaumont": {
     "name": "Buttes-Chaumont",
     "x": 549.2,
-    "y": 235.6
+    "y": 235.6,
+    "group": 71900
   },
   "buzenval": {
     "name": "Buzenval",
     "x": 586.2,
-    "y": 308.7
+    "y": 308.7,
+    "group": 479928
   },
   "berault": {
     "name": "Bérault",
     "x": 635.7,
-    "y": 326.6
+    "y": 326.6,
+    "group": 71650
   },
   "cadet": {
     "name": "Cadet",
     "x": 481.9,
-    "y": 242.5
+    "y": 242.5,
+    "group": 71351
   },
   "cambronne": {
     "name": "Cambronne",
     "x": 406.3,
-    "y": 321.0
+    "y": 321.0,
+    "group": 71167
   },
   "campo-formio": {
     "name": "Campo Formio",
     "x": 507.3,
-    "y": 355.0
+    "y": 355.0,
+    "group": 71063
   },
   "cardinal-lemoine": {
     "name": "Cardinal Lemoine",
     "x": 494.7,
-    "y": 323.3
+    "y": 323.3,
+    "group": 71153
   },
   "carrefour-pleyel": {
     "name": "Carrefour Pleyel",
     "x": 478.3,
-    "y": 124.0
+    "y": 124.0,
+    "group": 72217
   },
   "censier-daubenton": {
     "name": "Censier-Daubenton",
     "x": 494.7,
-    "y": 341.0
+    "y": 341.0,
+    "group": 71100
   },
   "champs-elysees-clemenceau": {
     "name": "Champs-Élysées – Clemenceau",
     "x": 425.8,
-    "y": 265.2
+    "y": 265.2,
+    "group": 71305
   },
   "chardon-lagache": {
     "name": "Chardon Lagache",
     "x": 339.9,
-    "y": 327.3
+    "y": 327.3,
+    "group": 71141
   },
   "charenton-ecoles": {
     "name": "Charenton-Écoles",
     "x": 606.5,
-    "y": 391.5
+    "y": 391.5,
+    "group": 70648
   },
   "charles-michels": {
     "name": "Charles Michels",
     "x": 375.5,
-    "y": 323.7
+    "y": 323.7,
+    "group": 71156
   },
   "charles-de-gaulle-etoile": {
     "name": "Charles de Gaulle – Étoile",
     "x": 393.2,
-    "y": 245.5
+    "y": 245.5,
+    "group": 71347
   },
   "charonne": {
     "name": "Charonne",
     "x": 554.8,
-    "y": 300.1
+    "y": 300.1,
+    "group": 73647
   },
   "chaussee-dantin-la-fayette": {
     "name": "Chaussée d’Antin – La Fayette",
     "x": 463.1,
-    "y": 250.7
+    "y": 250.7,
+    "group": 73689
   },
   "chemin-vert": {
     "name": "Chemin Vert",
     "x": 524.8,
-    "y": 294.5
+    "y": 294.5,
+    "group": 73622
   },
   "chevaleret": {
     "name": "Chevaleret",
     "x": 524.7,
-    "y": 355.6
+    "y": 355.6,
+    "group": 73651
   },
   "chevilly-larue": {
     "name": "Chevilly-Larue",
     "x": 521.7,
-    "y": 563.3
+    "y": 563.3,
+    "group": 73753
   },
   "chateau-rouge": {
     "name": "Château Rouge",
     "x": 491.0,
-    "y": 213.0
+    "y": 213.0,
+    "group": 71469
   },
   "chateau-de-vincennes": {
     "name": "Château de Vincennes",
     "x": 656.2,
-    "y": 329.4
+    "y": 329.4,
+    "group": 71634
   },
   "chateau-deau": {
     "name": "Château d’Eau",
     "x": 503.0,
-    "y": 251.8
+    "y": 251.8,
+    "group": 71333
   },
   "chateau-landon": {
     "name": "Château-Landon",
     "x": 513.5,
-    "y": 235.8
+    "y": 235.8,
+    "group": 474149
   },
   "chatelet": {
     "name": "Châtelet",
     "x": 486.4,
-    "y": 290.3
+    "y": 290.3,
+    "group": 71264
   },
   "chatillon-montrouge": {
     "name": "Châtillon-Montrouge",
     "x": 404.0,
-    "y": 422.3
+    "y": 422.3,
+    "group": 461505
   },
   "cite": {
     "name": "Cité",
     "x": 486.9,
-    "y": 300.5
+    "y": 300.5,
+    "group": 71223
   },
   "cluny-la-sorbonne": {
     "name": "Cluny-La Sorbonne",
     "x": 481.4,
-    "y": 311.2
+    "y": 311.2,
+    "group": 73619
   },
   "colonel-fabien": {
     "name": "Colonel Fabien",
     "x": 529.6,
-    "y": 238.0
+    "y": 238.0,
+    "group": 71893
   },
   "commerce": {
     "name": "Commerce",
     "x": 389.9,
-    "y": 328.5
+    "y": 328.5,
+    "group": 71132
   },
   "concorde": {
     "name": "Concorde",
     "x": 442.2,
-    "y": 268.9
+    "y": 268.9,
+    "group": 71298
   },
   "convention": {
     "name": "Convention",
     "x": 394.1,
-    "y": 349.7
+    "y": 349.7,
+    "group": 71075
   },
   "corentin-cariou": {
     "name": "Corentin Cariou",
     "x": 550.2,
-    "y": 191.1
+    "y": 191.1,
+    "group": 72031
   },
   "corentin-celton": {
     "name": "Corentin Celton",
     "x": 363.5,
-    "y": 377.2
+    "y": 377.2,
+    "group": 70990
   },
   "corvisart": {
     "name": "Corvisart",
     "x": 492.5,
-    "y": 369.8
+    "y": 369.8,
+    "group": 71013
   },
   "coteaux-beauclair": {
     "name": "Coteaux Beauclair",
     "x": 705.1,
-    "y": 225.3
+    "y": 225.3,
+    "group": 490783
   },
   "cour-saint-emilion": {
     "name": "Cour Saint-Émilion",
     "x": 558.4,
-    "y": 360.0
+    "y": 360.0,
+    "group": 71576
   },
   "courcelles": {
     "name": "Courcelles",
     "x": 408.3,
-    "y": 233.3
+    "y": 233.3,
+    "group": 71376
   },
   "couronnes": {
     "name": "Couronnes",
     "x": 547.3,
-    "y": 261.5
+    "y": 261.5,
+    "group": 71834
   },
   "crimee": {
     "name": "Crimée",
     "x": 541.0,
-    "y": 201.4
+    "y": 201.4,
+    "group": 72013
   },
   "croix-de-chavaux": {
     "name": "Croix de Chavaux",
     "x": 645.4,
-    "y": 292.7
+    "y": 292.7,
+    "group": 71756
   },
   "creteil-pointe-du-lac": {
     "name": "Créteil – Pointe du Lac",
     "x": 699.5,
-    "y": 537.8
+    "y": 537.8,
+    "group": 69884
   },
   "creteil-universite": {
     "name": "Créteil-Université",
     "x": 674.5,
-    "y": 479.6
+    "y": 479.6,
+    "group": 70172
   },
   "creteillechat": {
     "name": "Créteil–L’Échat",
     "x": 672.5,
-    "y": 461.0
+    "y": 461.0,
+    "group": 70269
   },
   "creteilprefecture": {
     "name": "Créteil–Préfecture",
     "x": 690.5,
-    "y": 507.0
+    "y": 507.0,
+    "group": 70021
   },
   "danube": {
     "name": "Danube",
     "x": 571.8,
-    "y": 226.5
+    "y": 226.5,
+    "group": 71930
   },
   "daumesnil": {
     "name": "Daumesnil",
     "x": 575.3,
-    "y": 343.1
+    "y": 343.1,
+    "group": 71614
   },
   "denfert-rochereau": {
     "name": "Denfert-Rochereau",
     "x": 459.6,
-    "y": 358.6
+    "y": 358.6,
+    "group": 71056
   },
   "dugommier": {
     "name": "Dugommier",
     "x": 563.8,
-    "y": 344.3
+    "y": 344.3,
+    "group": 71606
   },
   "dupleix": {
     "name": "Dupleix",
     "x": 389.3,
-    "y": 312.9
+    "y": 312.9,
+    "group": 71197
   },
   "duroc": {
     "name": "Duroc",
     "x": 431.3,
-    "y": 322.3
+    "y": 322.3,
+    "group": 71159
   },
   "edgar-quinet": {
     "name": "Edgar Quinet",
     "x": 448.9,
-    "y": 339.8
+    "y": 339.8,
+    "group": 71108
   },
   "esplanade-de-la-defense": {
     "name": "Esplanade de la Défense",
     "x": 309.6,
-    "y": 209.0
+    "y": 209.0,
+    "group": 71485
   },
   "europe": {
     "name": "Europe",
     "x": 441.4,
-    "y": 234.9
+    "y": 234.9,
+    "group": 73617
   },
   "exelmans": {
     "name": "Exelmans",
     "x": 327.5,
-    "y": 335.0
+    "y": 335.0,
+    "group": 71124
   },
   "faidherbe-chaligny": {
     "name": "Faidherbe Chaligny",
     "x": 553.7,
-    "y": 313.6
+    "y": 313.6,
+    "group": 74001
   },
   "falguiere": {
     "name": "Falguière",
     "x": 433.3,
-    "y": 329.4
+    "y": 329.4,
+    "group": 73641
   },
   "filles-du-calvaire": {
     "name": "Filles du Calvaire",
     "x": 522.1,
-    "y": 277.6
+    "y": 277.6,
+    "group": 71277
   },
   "fort-daubervilliers": {
     "name": "Fort d’Aubervilliers",
     "x": 590.7,
-    "y": 135.2
+    "y": 135.2,
+    "group": 73695
   },
   "franklin-d-roosevelt": {
     "name": "Franklin D. Roosevelt",
     "x": 417.4,
-    "y": 261.6
+    "y": 261.6,
+    "group": 71318
   },
   "front-populaire": {
     "name": "Front Populaire",
     "x": 520.7,
-    "y": 158.3
+    "y": 158.3,
+    "group": 74041
   },
   "felix-faure": {
     "name": "Félix Faure",
     "x": 386.2,
-    "y": 334.1
+    "y": 334.1,
+    "group": 71137
   },
   "gabriel-peri": {
     "name": "Gabriel Péri",
     "x": 391.2,
-    "y": 131.2
+    "y": 131.2,
+    "group": 72203
   },
   "gallieni": {
     "name": "Gallieni",
     "x": 613.0,
-    "y": 271.9
+    "y": 271.9,
+    "group": 71817
   },
   "gambetta": {
     "name": "Gambetta",
     "x": 578.7,
-    "y": 272.6
+    "y": 272.6,
+    "group": 71808
   },
   "gare-de-lyon": {
     "name": "Gare de Lyon",
     "x": 535.1,
-    "y": 328.8
+    "y": 328.8,
+    "group": 73626
   },
   "gare-de-lest": {
     "name": "Gare de l’Est",
     "x": 506.3,
-    "y": 242.1
+    "y": 242.1,
+    "group": 71359
   },
   "gare-du-nord": {
     "name": "Gare du Nord",
     "x": 504.0,
-    "y": 231.5
+    "y": 231.5,
+    "group": 71410
   },
   "gare-d-austerlitz": {
     "name": "Gare d’Austerlitz",
     "x": 519.7,
-    "y": 335.1
+    "y": 335.1,
+    "group": 71135
   },
   "garibaldi": {
     "name": "Garibaldi",
     "x": 458.8,
-    "y": 159.6
+    "y": 159.6,
+    "group": 72128
   },
   "gaite": {
     "name": "Gaîté",
     "x": 441.8,
-    "y": 345.4
+    "y": 345.4,
+    "group": 73675
   },
   "george-v": {
     "name": "George V",
     "x": 401.9,
-    "y": 253.4
+    "y": 253.4,
+    "group": 71328
   },
   "glaciere": {
     "name": "Glacière",
     "x": 480.0,
-    "y": 366.1
+    "y": 366.1,
+    "group": 71026
   },
   "goncourt": {
     "name": "Goncourt",
     "x": 530.1,
-    "y": 259.1
+    "y": 259.1,
+    "group": 71840
   },
   "grands-boulevards": {
     "name": "Grands Boulevards",
     "x": 481.9,
-    "y": 255.6
+    "y": 255.6,
+    "group": 71326
   },
   "guy-moquet": {
     "name": "Guy Môquet",
     "x": 450.4,
-    "y": 197.8
+    "y": 197.8,
+    "group": 71528
   },
   "havre-caumartin": {
     "name": "Havre-Caumartin",
     "x": 451.1,
-    "y": 249.1
+    "y": 249.1,
+    "group": 482368
   },
   "hoche": {
     "name": "Hoche",
     "x": 586.9,
-    "y": 200.5
+    "y": 200.5,
+    "group": 72004
   },
   "hopital-bicetre": {
     "name": "Hôpital Bicêtre",
     "x": 491.3,
-    "y": 424.8
+    "y": 424.8,
+    "group": 70445
   },
   "hotel-de-ville": {
     "name": "Hôtel de Ville",
     "x": 494.1,
-    "y": 293.6
+    "y": 293.6,
+    "group": 415852
   },
   "invalides": {
     "name": "Invalides",
     "x": 427.1,
-    "y": 286.0
+    "y": 286.0,
+    "group": 71274
   },
   "iena": {
     "name": "Iéna",
     "x": 390.3,
-    "y": 273.4
+    "y": 273.4,
+    "group": 71294
   },
   "jacques-bonsergent": {
     "name": "Jacques Bonsergent",
     "x": 512.5,
-    "y": 257.9
+    "y": 257.9,
+    "group": 71322
   },
   "jasmin": {
     "name": "Jasmin",
     "x": 343.1,
-    "y": 307.2
+    "y": 307.2,
+    "group": 73657
   },
   "jaures": {
     "name": "Jaurès",
     "x": 529.6,
-    "y": 224.8
+    "y": 224.8,
+    "group": 71940
   },
   "javel-andre-citroen": {
     "name": "Javel – André Citroën",
     "x": 361.6,
-    "y": 324.7
+    "y": 324.7,
+    "group": 71150
   },
   "jourdain": {
     "name": "Jourdain",
     "x": 563.4,
-    "y": 244.9
+    "y": 244.9,
+    "group": 71868
   },
   "jules-joffrin": {
     "name": "Jules Joffrin",
     "x": 482.3,
-    "y": 197.3
+    "y": 197.3,
+    "group": 71521
   },
   "jussieu": {
     "name": "Jussieu",
     "x": 500.8,
-    "y": 325.0
+    "y": 325.0,
+    "group": 71148
   },
   "kleber": {
     "name": "Kléber",
     "x": 388.6,
-    "y": 255.5
+    "y": 255.5,
+    "group": 73656
   },
   "la-chapelle": {
     "name": "La Chapelle",
     "x": 510.7,
-    "y": 219.3
+    "y": 219.3,
+    "group": 71434
   },
   "la-courneuve-8-mai-1945": {
     "name": "La Courneuve – 8 Mai 1945",
     "x": 601.9,
-    "y": 119.1
+    "y": 119.1,
+    "group": 73696
   },
   "la-dhuys": {
     "name": "La Dhuys",
     "x": 701.7,
-    "y": 237.0
+    "y": 237.0,
+    "group": 490782
   },
   "la-defense": {
     "name": "La Défense",
     "x": 286.4,
-    "y": 197.9
+    "y": 197.9,
+    "group": 71517
   },
   "la-fourche": {
     "name": "La Fourche",
     "x": 447.8,
-    "y": 211.7
+    "y": 211.7,
+    "group": 71474
   },
   "la-motte-picquet-grenelle": {
     "name": "La Motte-Picquet – Grenelle",
     "x": 398.6,
-    "y": 316.1
+    "y": 316.1,
+    "group": 71199
   },
   "la-muette": {
     "name": "La Muette",
     "x": 353.9,
-    "y": 291.9
+    "y": 291.9,
+    "group": 474150
   },
   "la-tour-maubourg": {
     "name": "La Tour Maubourg",
     "x": 420.1,
-    "y": 292.8
+    "y": 292.8,
+    "group": 71242
   },
   "lamarck-caulaincourt": {
     "name": "Lamarck-Caulaincourt",
     "x": 471.3,
-    "y": 204.8
+    "y": 204.8,
+    "group": 71492
   },
   "laumiere": {
     "name": "Laumière",
     "x": 544.0,
-    "y": 217.8
+    "y": 217.8,
+    "group": 71957
   },
   "le-kremlin-bicetre": {
     "name": "Le Kremlin-Bicêtre",
     "x": 514.1,
-    "y": 424.0
+    "y": 424.0,
+    "group": 70452
   },
   "le-peletier": {
     "name": "Le Peletier",
     "x": 474.6,
-    "y": 245.3
+    "y": 245.3,
+    "group": 478885
   },
   "ledru-rollin": {
     "name": "Ledru Rollin",
     "x": 537.4,
-    "y": 309.9
+    "y": 309.9,
+    "group": 71693
   },
   "les-agnettes": {
     "name": "Les Agnettes",
     "x": 376.0,
-    "y": 112.7
+    "y": 112.7,
+    "group": 72240
   },
   "les-gobelins": {
     "name": "Les Gobelins",
     "x": 496.4,
-    "y": 352.9
+    "y": 352.9,
+    "group": 71076
   },
   "les-halles": {
     "name": "Les Halles",
     "x": 484.1,
-    "y": 279.6
+    "y": 279.6,
+    "group": 73794
   },
   "les-sablons": {
     "name": "Les Sablons",
     "x": 350.4,
-    "y": 228.7
+    "y": 228.7,
+    "group": 425779
   },
   "liberte": {
     "name": "Liberté",
     "x": 593.3,
-    "y": 378.5
+    "y": 378.5,
+    "group": 71558
   },
   "liege": {
     "name": "Liège",
     "x": 450.0,
-    "y": 232.5
+    "y": 232.5,
+    "group": 71382
   },
   "louis-blanc": {
     "name": "Louis Blanc",
     "x": 518.5,
-    "y": 228.5
+    "y": 228.5,
+    "group": 71407
   },
   "louise-michel": {
     "name": "Louise Michel",
     "x": 379.2,
-    "y": 207.5
+    "y": 207.5,
+    "group": 73667
   },
   "lourmel": {
     "name": "Lourmel",
     "x": 368.4,
-    "y": 345.2
+    "y": 345.2,
+    "group": 71086
   },
   "louvre-rivoli": {
     "name": "Louvre-Rivoli",
     "x": 475.6,
-    "y": 284.3
+    "y": 284.3,
+    "group": 73630
   },
   "lhay-les-roses": {
     "name": "L’Haÿ-les-Roses",
     "x": 499.7,
-    "y": 519.9
+    "y": 519.9,
+    "group": 69974
   },
   "mabillon": {
     "name": "Mabillon",
     "x": 465.4,
-    "y": 305.8
+    "y": 305.8,
+    "group": 73639
   },
   "madeleine": {
     "name": "Madeleine",
     "x": 447.7,
-    "y": 258.5
+    "y": 258.5,
+    "group": 71324
   },
   "mairie-de-clichy": {
     "name": "Mairie de Clichy",
     "x": 411.8,
-    "y": 167.5
+    "y": 167.5,
+    "group": 72118
   },
   "mairie-de-montreuil": {
     "name": "Mairie de Montreuil",
     "x": 658.1,
-    "y": 280.2
+    "y": 280.2,
+    "group": 71785
   },
   "mairie-de-montrouge": {
     "name": "Mairie de Montrouge",
     "x": 436.8,
-    "y": 400.4
+    "y": 400.4,
+    "group": 70586
   },
   "mairie-de-saint-ouen": {
     "name": "Mairie de Saint-Ouen",
     "x": 463.2,
-    "y": 141.7
+    "y": 141.7,
+    "group": 72168
   },
   "mairie-des-lilas": {
     "name": "Mairie des Lilas",
     "x": 612.6,
-    "y": 232.1
+    "y": 232.1,
+    "group": 71909
   },
   "mairie-daubervilliers": {
     "name": "Mairie d’Aubervilliers",
     "x": 547.6,
-    "y": 138.6
+    "y": 138.6,
+    "group": 72524
   },
   "mairie-dissy": {
     "name": "Mairie d’Issy",
     "x": 353.0,
-    "y": 384.9
+    "y": 384.9,
+    "group": 70671
   },
   "mairie-divry": {
     "name": "Mairie d’Ivry",
     "x": 554.1,
-    "y": 422.9
+    "y": 422.9,
+    "group": 70488
   },
   "maison-blanche": {
     "name": "Maison Blanche",
     "x": 507.8,
-    "y": 391.8
+    "y": 391.8,
+    "group": 70645
   },
   "maisons-alfort-les-juilliottes": {
     "name": "Maisons-Alfort-Les Juilliottes",
     "x": 665.5,
-    "y": 442.6
+    "y": 442.6,
+    "group": 70358
   },
   "maisons-alfort-stade": {
     "name": "Maisons-Alfort-Stade",
     "x": 645.4,
-    "y": 426.7
+    "y": 426.7,
+    "group": 70426
   },
   "malakoff-plateau-de-vanves": {
     "name": "Malakoff – Plateau de Vanves",
     "x": 398.1,
-    "y": 389.7
+    "y": 389.7,
+    "group": 73766
   },
   "malakoff-rue-etienne-dolet": {
     "name": "Malakoff – Rue Étienne Dolet",
     "x": 395.6,
-    "y": 409.7
+    "y": 409.7,
+    "group": 70562
   },
   "malesherbes": {
     "name": "Malesherbes",
     "x": 417.4,
-    "y": 223.5
+    "y": 223.5,
+    "group": 71416
   },
   "maraichers": {
     "name": "Maraîchers",
     "x": 593.7,
-    "y": 306.6
+    "y": 306.6,
+    "group": 71703
   },
   "marcadet-poissonniers": {
     "name": "Marcadet-Poissonniers",
     "x": 491.3,
-    "y": 199.9
+    "y": 199.9,
+    "group": 71511
   },
   "marcel-sembat": {
     "name": "Marcel Sembat",
     "x": 298.4,
-    "y": 359.2
+    "y": 359.2,
+    "group": 71054
   },
   "marx-dormoy": {
     "name": "Marx Dormoy",
     "x": 509.9,
-    "y": 202.6
+    "y": 202.6,
+    "group": 71510
   },
   "maubert-mutualite": {
     "name": "Maubert-Mutualité",
     "x": 488.5,
-    "y": 313.9
+    "y": 313.9,
+    "group": 71190
   },
   "michel-bizot": {
     "name": "Michel Bizot",
     "x": 586.9,
-    "y": 349.6
+    "y": 349.6,
+    "group": 71595
   },
   "michel-ange-auteuil": {
     "name": "Michel-Ange – Auteuil",
     "x": 335.7,
-    "y": 319.9
+    "y": 319.9,
+    "group": 71206
   },
   "michel-ange-molitor": {
     "name": "Michel-Ange – Molitor",
     "x": 331.3,
-    "y": 327.5
+    "y": 327.5,
+    "group": 73658
   },
   "mirabeau": {
     "name": "Mirabeau",
     "x": 351.4,
-    "y": 322.0
+    "y": 322.0,
+    "group": 71162
   },
   "miromesnil": {
     "name": "Miromesnil",
     "x": 427.4,
-    "y": 248.7
+    "y": 248.7,
+    "group": 71346
   },
   "monceau": {
     "name": "Monceau",
     "x": 416.8,
-    "y": 230.6
+    "y": 230.6,
+    "group": 73671
   },
   "montgallet": {
     "name": "Montgallet",
     "x": 565.4,
-    "y": 330.5
+    "y": 330.5,
+    "group": 71631
   },
   "montparnasse-bienvenue": {
     "name": "Montparnasse-Bienvenüe",
     "x": 442.3,
-    "y": 333.4
+    "y": 333.4,
+    "group": 71139
   },
   "montreuil-hopital": {
     "name": "Montreuil – Hôpital",
     "x": 682.1,
-    "y": 236.0
+    "y": 236.0,
+    "group": 71897
   },
   "mouton-duvernet": {
     "name": "Mouton-Duvernet",
     "x": 454.9,
-    "y": 366.2
+    "y": 366.2,
+    "group": 73653
   },
   "menilmontant": {
     "name": "Ménilmontant",
     "x": 552.8,
-    "y": 268.8
+    "y": 268.8,
+    "group": 71815
   },
   "nation": {
     "name": "Nation",
     "x": 574.5,
-    "y": 319.4
+    "y": 319.4,
+    "group": 71673
   },
   "nationale": {
     "name": "Nationale",
     "x": 515.1,
-    "y": 360.4
+    "y": 360.4,
+    "group": 71043
   },
   "notre-dame-de-lorette": {
     "name": "Notre-Dame-de-Lorette",
     "x": 469.1,
-    "y": 242.4
+    "y": 242.4,
+    "group": 71350
   },
   "notre-dame-des-champs": {
     "name": "Notre-Dame-des-Champs",
     "x": 453.2,
-    "y": 328.0
+    "y": 328.0,
+    "group": 71138
   },
   "oberkampf": {
     "name": "Oberkampf",
     "x": 524.4,
-    "y": 272.8
+    "y": 272.8,
+    "group": 71803
   },
   "odeon": {
     "name": "Odéon",
     "x": 473.9,
-    "y": 308.3
+    "y": 308.3,
+    "group": 73618
   },
   "olympiades": {
     "name": "Olympiades",
     "x": 523.0,
-    "y": 377.0
+    "y": 377.0,
+    "group": 71557
   },
   "opera": {
     "name": "Opéra",
     "x": 458.6,
-    "y": 257.4
+    "y": 257.4,
+    "group": 71337
   },
   "ourcq": {
     "name": "Ourcq",
     "x": 557.0,
-    "y": 212.6
+    "y": 212.6,
+    "group": 71972
   },
   "palais-royal-musee-du-louvre": {
     "name": "Palais Royal – Musée du Louvre",
     "x": 467.6,
-    "y": 279.4
+    "y": 279.4,
+    "group": 71297
   },
   "parmentier": {
     "name": "Parmentier",
     "x": 536.5,
-    "y": 272.1
+    "y": 272.1,
+    "group": 71801
   },
   "passy": {
     "name": "Passy",
     "x": 375.1,
-    "y": 293.6
+    "y": 293.6,
+    "group": 71237
   },
   "pasteur": {
     "name": "Pasteur",
     "x": 423.9,
-    "y": 334.0
+    "y": 334.0,
+    "group": 71125
   },
   "pelleport": {
     "name": "Pelleport",
     "x": 585.5,
-    "y": 263.3
+    "y": 263.3,
+    "group": 71828
   },
   "pereire-levallois": {
     "name": "Pereire-Levallois",
     "x": 396.8,
-    "y": 218.0
+    "y": 218.0,
+    "group": 71453
   },
   "pernety": {
     "name": "Pernety",
     "x": 434.7,
-    "y": 357.6
+    "y": 357.6,
+    "group": 412687
   },
   "philippe-auguste": {
     "name": "Philippe Auguste",
     "x": 566.0,
-    "y": 291.9
+    "y": 291.9,
+    "group": 71751
   },
   "picpus": {
     "name": "Picpus",
     "x": 585.0,
-    "y": 327.7
+    "y": 327.7,
+    "group": 71639
   },
   "pierre-et-marie-curie": {
     "name": "Pierre et Marie Curie",
     "x": 541.3,
-    "y": 408.0
+    "y": 408.0,
+    "group": 70537
   },
   "pigalle": {
     "name": "Pigalle",
     "x": 469.4,
-    "y": 225.3
+    "y": 225.3,
+    "group": 71409
   },
   "place-monge": {
     "name": "Place Monge",
     "x": 495.8,
-    "y": 333.8
+    "y": 333.8,
+    "group": 71133
   },
   "place-de-clichy": {
     "name": "Place de Clichy",
     "x": 451.6,
-    "y": 220.7
+    "y": 220.7,
+    "group": 71435
   },
   "place-des-fetes": {
     "name": "Place des Fêtes",
     "x": 570.0,
-    "y": 240.1
+    "y": 240.1,
+    "group": 71885
   },
   "place-ditalie": {
     "name": "Place d’Italie",
     "x": 502.3,
-    "y": 366.2
+    "y": 366.2,
+    "group": 71033
   },
   "plaisance": {
     "name": "Plaisance",
     "x": 426.6,
-    "y": 364.2
+    "y": 364.2,
+    "group": 71039
   },
   "poissonniere": {
     "name": "Poissonnière",
     "x": 489.6,
-    "y": 239.5
+    "y": 239.5,
+    "group": 71363
   },
   "pont-cardinet": {
     "name": "Pont Cardinet",
     "x": 428.5,
-    "y": 205.1
+    "y": 205.1,
+    "group": 71475
   },
   "pont-marie": {
     "name": "Pont Marie",
     "x": 504.8,
-    "y": 304.3
+    "y": 304.3,
+    "group": 71217
   },
   "pont-neuf": {
     "name": "Pont Neuf",
     "x": 477.7,
-    "y": 290.5
+    "y": 290.5,
+    "group": 71253
   },
   "pont-de-levallois-becon": {
     "name": "Pont de Levallois – Bécon",
     "x": 365.3,
-    "y": 184.2
+    "y": 184.2,
+    "group": 72057
   },
   "pont-de-neuilly": {
     "name": "Pont de Neuilly",
     "x": 329.1,
-    "y": 218.5
+    "y": 218.5,
+    "group": 71442
   },
   "pont-de-sevres": {
     "name": "Pont de Sèvres",
     "x": 275.5,
-    "y": 369.9
+    "y": 369.9,
+    "group": 70698
   },
   "porte-dauphine": {
     "name": "Porte Dauphine",
     "x": 359.2,
-    "y": 255.0
+    "y": 255.0,
+    "group": 474152
   },
   "porte-doree": {
     "name": "Porte Dorée",
     "x": 592.4,
-    "y": 356.0
+    "y": 356.0,
+    "group": 71591
   },
   "porte-maillot": {
     "name": "Porte Maillot",
     "x": 370.3,
-    "y": 238.2
+    "y": 238.2,
+    "group": 71379
   },
   "porte-de-bagnolet": {
     "name": "Porte de Bagnolet",
     "x": 597.2,
-    "y": 273.9
+    "y": 273.9,
+    "group": 71799
   },
   "porte-de-champerret": {
     "name": "Porte de Champerret",
     "x": 389.1,
-    "y": 214.9
+    "y": 214.9,
+    "group": 71450
   },
   "porte-de-charenton": {
     "name": "Porte de Charenton",
     "x": 583.2,
-    "y": 361.7
+    "y": 361.7,
+    "group": 71579
   },
   "porte-de-choisy": {
     "name": "Porte de Choisy",
     "x": 518.2,
-    "y": 397.1
+    "y": 397.1,
+    "group": 70604
   },
   "porte-de-clichy": {
     "name": "Porte de Clichy",
     "x": 425.0,
-    "y": 191.2
+    "y": 191.2,
+    "group": 71545
   },
   "porte-de-clignancourt": {
     "name": "Porte de Clignancourt",
     "x": 482.4,
-    "y": 183.5
+    "y": 183.5,
+    "group": 478883
   },
   "porte-de-montreuil": {
     "name": "Porte de Montreuil",
     "x": 604.3,
-    "y": 303.7
+    "y": 303.7,
+    "group": 71710
   },
   "porte-de-pantin": {
     "name": "Porte de Pantin",
     "x": 567.7,
-    "y": 208.3
+    "y": 208.3,
+    "group": 71989
   },
   "porte-de-saint-cloud": {
     "name": "Porte de Saint-Cloud",
     "x": 323.0,
-    "y": 347.3
+    "y": 347.3,
+    "group": 71084
   },
   "porte-de-saint-ouen": {
     "name": "Porte de Saint-Ouen",
     "x": 453.5,
-    "y": 183.6
+    "y": 183.6,
+    "group": 72078
   },
   "porte-de-vanves": {
     "name": "Porte de Vanves",
     "x": 411.0,
-    "y": 375.3
+    "y": 375.3,
+    "group": 71006
   },
   "porte-de-versailles": {
     "name": "Porte de Versailles",
     "x": 379.1,
-    "y": 362.5
+    "y": 362.5,
+    "group": 71045
   },
   "porte-de-vincennes": {
     "name": "Porte de Vincennes",
     "x": 597.4,
-    "y": 321.5
+    "y": 321.5,
+    "group": 71663
   },
   "porte-de-la-chapelle": {
     "name": "Porte de la Chapelle",
     "x": 509.1,
-    "y": 184.0
+    "y": 184.0,
+    "group": 72064
   },
   "porte-de-la-villette": {
     "name": "Porte de la Villette",
     "x": 556.3,
-    "y": 183.6
+    "y": 183.6,
+    "group": 72430
   },
   "porte-des-lilas": {
     "name": "Porte des Lilas",
     "x": 594.7,
-    "y": 239.3
+    "y": 239.3,
+    "group": 71889
   },
   "porte-dauteuil": {
     "name": "Porte d’Auteuil",
     "x": 324.1,
-    "y": 319.7
+    "y": 319.7,
+    "group": 71169
   },
   "porte-ditalie": {
     "name": "Porte d’Italie",
     "x": 509.4,
-    "y": 398.9
+    "y": 398.9,
+    "group": 70596
   },
   "porte-divry": {
     "name": "Porte d’Ivry",
     "x": 526.8,
-    "y": 393.0
+    "y": 393.0,
+    "group": 70636
   },
   "porte-dorleans": {
     "name": "Porte d’Orléans",
     "x": 447.4,
-    "y": 387.4
+    "y": 387.4,
+    "group": 70657
   },
   "pre-saint-gervais": {
     "name": "Pré Saint-Gervais",
     "x": 579.9,
-    "y": 230.7
+    "y": 230.7,
+    "group": 71911
   },
   "pyramides": {
     "name": "Pyramides",
     "x": 463.3,
-    "y": 270.5
+    "y": 270.5,
+    "group": 73788
   },
   "pyrenees": {
     "name": "Pyrénées",
     "x": 556.0,
-    "y": 248.3
+    "y": 248.3,
+    "group": 71864
   },
   "pere-lachaise": {
     "name": "Père Lachaise",
     "x": 558.8,
-    "y": 279.3
+    "y": 279.3,
+    "group": 71787
   },
   "quai-de-la-gare": {
     "name": "Quai de la Gare",
     "x": 533.3,
-    "y": 349.8
+    "y": 349.8,
+    "group": 71597
   },
   "quai-de-la-rapee": {
     "name": "Quai de la Rapée",
     "x": 520.7,
-    "y": 323.8
+    "y": 323.8,
+    "group": 71637
   },
   "quatre-septembre": {
     "name": "Quatre Septembre",
     "x": 466.8,
-    "y": 260.0
+    "y": 260.0,
+    "group": 71313
   },
   "rambuteau": {
     "name": "Rambuteau",
     "x": 498.1,
-    "y": 283.2
+    "y": 283.2,
+    "group": 71273
   },
   "ranelagh": {
     "name": "Ranelagh",
     "x": 346.6,
-    "y": 299.0
+    "y": 299.0,
+    "group": 71243
   },
   "raspail": {
     "name": "Raspail",
     "x": 456.8,
-    "y": 344.5
+    "y": 344.5,
+    "group": 71088
   },
   "rennes": {
     "name": "Rennes",
     "x": 451.4,
-    "y": 318.4
+    "y": 318.4,
+    "group": 73640
   },
   "reuilly-diderot": {
     "name": "Reuilly-Diderot",
     "x": 557.5,
-    "y": 322.0
+    "y": 322.0,
+    "group": 71654
   },
   "richard-lenoir": {
     "name": "Richard Lenoir",
     "x": 531.6,
-    "y": 286.9
+    "y": 286.9,
+    "group": 73648
   },
   "richelieu-drouot": {
     "name": "Richelieu-Drouot",
     "x": 471.2,
-    "y": 253.7
+    "y": 253.7,
+    "group": 71330
   },
   "riquet": {
     "name": "Riquet",
     "x": 534.4,
-    "y": 209.5
+    "y": 209.5,
+    "group": 71977
   },
   "robespierre": {
     "name": "Robespierre",
     "x": 624.4,
-    "y": 298.3
+    "y": 298.3,
+    "group": 71725
   },
   "romainville-carnot": {
     "name": "Romainville – Carnot",
     "x": 656.8,
-    "y": 222.8
+    "y": 222.8,
+    "group": 71947
   },
   "rome": {
     "name": "Rome",
     "x": 440.5,
-    "y": 225.0
+    "y": 225.0,
+    "group": 71408
   },
   "rosny-bois-perrier": {
     "name": "Rosny-Bois-Perrier",
     "x": 729.0,
-    "y": 223.9
+    "y": 223.9,
+    "group": 426280
   },
   "rue-saint-maur": {
     "name": "Rue Saint-Maur",
     "x": 545.8,
-    "y": 274.8
+    "y": 274.8,
+    "group": 71795
   },
   "rue-de-la-pompe": {
     "name": "Rue de la Pompe",
     "x": 361.7,
-    "y": 275.7
+    "y": 275.7,
+    "group": 71292
   },
   "rue-des-boulets": {
     "name": "Rue des Boulets",
     "x": 563.8,
-    "y": 308.1
+    "y": 308.1,
+    "group": 71694
   },
   "rue-du-bac": {
     "name": "Rue du Bac",
     "x": 447.8,
-    "y": 299.8
+    "y": 299.8,
+    "group": 71227
   },
   "reaumur-sebastopol": {
     "name": "Réaumur Sébastopol",
     "x": 495.6,
-    "y": 268.3
+    "y": 268.3,
+    "group": 73636
   },
   "republique": {
     "name": "République",
     "x": 516.8,
-    "y": 265.5
+    "y": 265.5,
+    "group": 71311
   },
   "saint-ambroise": {
     "name": "Saint-Ambroise",
     "x": 535.3,
-    "y": 282.5
+    "y": 282.5,
+    "group": 71781
   },
   "saint-augustin": {
     "name": "Saint-Augustin",
     "x": 440.9,
-    "y": 246.7
+    "y": 246.7,
+    "group": 73690
   },
   "saint-denis-pleyel": {
     "name": "Saint-Denis – Pleyel",
     "x": 485.5,
-    "y": 128.2
+    "y": 128.2,
+    "group": 490784
   },
   "saint-denis-porte-de-paris": {
     "name": "Saint-Denis – Porte de Paris",
     "x": 502.7,
-    "y": 93.9
+    "y": 93.9,
+    "group": 72285
   },
   "saint-denis-universite": {
     "name": "Saint-Denis – Université",
     "x": 518.4,
-    "y": 50.0
+    "y": 50.0,
+    "group": 72358
   },
   "saint-fargeau": {
     "name": "Saint-Fargeau",
     "x": 590.9,
-    "y": 253.2
+    "y": 253.2,
+    "group": 71860
   },
   "saint-francois-xavier": {
     "name": "Saint-François-Xavier",
     "x": 427.1,
-    "y": 310.1
+    "y": 310.1,
+    "group": 71204
   },
   "saint-georges": {
     "name": "Saint-Georges",
     "x": 469.7,
-    "y": 236.5
+    "y": 236.5,
+    "group": 71366
   },
   "saint-germain-des-pres": {
     "name": "Saint-Germain-des-Prés",
     "x": 462.3,
-    "y": 303.9
+    "y": 303.9,
+    "group": 71216
   },
   "saint-jacques": {
     "name": "Saint-Jacques",
     "x": 468.4,
-    "y": 361.2
+    "y": 361.2,
+    "group": 71041
   },
   "saint-lazare": {
     "name": "Saint-Lazare",
     "x": 447.2,
-    "y": 243.9
+    "y": 243.9,
+    "group": 71370
   },
   "saint-mande": {
     "name": "Saint-Mandé",
     "x": 616.7,
-    "y": 324.0
+    "y": 324.0,
+    "group": 71647
   },
   "saint-marcel": {
     "name": "Saint-Marcel",
     "x": 511.7,
-    "y": 346.0
+    "y": 346.0,
+    "group": 71092
   },
   "saint-michel": {
     "name": "Saint-Michel",
     "x": 479.6,
-    "y": 305.4
+    "y": 305.4,
+    "group": 73620
   },
   "saint-ouen": {
     "name": "Saint-Ouen",
     "x": 440.4,
-    "y": 164.0
+    "y": 164.0,
+    "group": 72126
   },
   "saint-paul": {
     "name": "Saint-Paul",
     "x": 511.7,
-    "y": 299.7
+    "y": 299.7,
+    "group": 71222
   },
   "saint-philippe-du-roule": {
     "name": "Saint-Philippe du Roule",
     "x": 419.1,
-    "y": 253.4
+    "y": 253.4,
+    "group": 71334
   },
   "saint-placide": {
     "name": "Saint-Placide",
     "x": 449.6,
-    "y": 322.7
+    "y": 322.7,
+    "group": 71184
   },
   "saint-sulpice": {
     "name": "Saint-Sulpice",
     "x": 456.7,
-    "y": 311.2
+    "y": 311.2,
+    "group": 71202
   },
   "saint-sebastien-froissart": {
     "name": "Saint-Sébastien-Froissart",
     "x": 523.1,
-    "y": 283.3
+    "y": 283.3,
+    "group": 71777
   },
   "sentier": {
     "name": "Sentier",
     "x": 485.5,
-    "y": 265.9
+    "y": 265.9,
+    "group": 73634
   },
   "serge-gainsbourg": {
     "name": "Serge Gainsbourg",
     "x": 632.1,
-    "y": 227.8
+    "y": 227.8,
+    "group": 490779
   },
   "simplon": {
     "name": "Simplon",
     "x": 487.1,
-    "y": 191.9
+    "y": 191.9,
+    "group": 71556
   },
   "solferino": {
     "name": "Solférino",
     "x": 443.0,
-    "y": 290.7
+    "y": 290.7,
+    "group": 71270
   },
   "stalingrad": {
     "name": "Stalingrad",
     "x": 523.7,
-    "y": 219.2
+    "y": 219.2,
+    "group": 71961
   },
   "strasbourg-saint-denis": {
     "name": "Strasbourg-Saint-Denis",
     "x": 499.1,
-    "y": 260.5
+    "y": 260.5,
+    "group": 73633
   },
   "sully-morland": {
     "name": "Sully-Morland",
     "x": 512.7,
-    "y": 309.7
+    "y": 309.7,
+    "group": 71201
   },
   "sevres-babylone": {
     "name": "Sèvres-Babylone",
     "x": 449.0,
-    "y": 310.3
+    "y": 310.3,
+    "group": 71203
   },
   "sevres-lecourbe": {
     "name": "Sèvres-Lecourbe",
     "x": 418.2,
-    "y": 326.2
+    "y": 326.2,
+    "group": 71144
   },
   "segur": {
     "name": "Ségur",
     "x": 414.4,
-    "y": 322.2
+    "y": 322.2,
+    "group": 71157
   },
   "temple": {
     "name": "Temple",
     "x": 511.4,
-    "y": 268.6
+    "y": 268.6,
+    "group": 71296
   },
   "ternes": {
     "name": "Ternes",
     "x": 397.8,
-    "y": 237.1
+    "y": 237.1,
+    "group": 71367
   },
   "thiais-orly": {
     "name": "Thiais – Orly",
     "x": 533.3,
-    "y": 597.9
+    "y": 597.9,
+    "group": 69677
   },
   "tolbiac": {
     "name": "Tolbiac",
     "x": 504.9,
-    "y": 379.1
+    "y": 379.1,
+    "group": 71001
   },
   "trinite-destienne-dorves": {
     "name": "Trinité d’Estienne d’Orves",
     "x": 461.1,
-    "y": 241.6
+    "y": 241.6,
+    "group": 71355
   },
   "trocadero": {
     "name": "Trocadéro",
     "x": 377.1,
-    "y": 277.4
+    "y": 277.4,
+    "group": 71285
   },
   "tuileries": {
     "name": "Tuileries",
     "x": 455.7,
-    "y": 274.6
+    "y": 274.6,
+    "group": 71284
   },
   "telegraphe": {
     "name": "Télégraphe",
     "x": 580.6,
-    "y": 243.9
+    "y": 243.9,
+    "group": 71870
   },
   "vaneau": {
     "name": "Vaneau",
     "x": 439.5,
-    "y": 317.4
+    "y": 317.4,
+    "group": 71170
   },
   "varenne": {
     "name": "Varenne",
     "x": 428.3,
-    "y": 295.2
+    "y": 295.2,
+    "group": 71232
   },
   "vaugirard": {
     "name": "Vaugirard",
     "x": 402.9,
-    "y": 343.0
+    "y": 343.0,
+    "group": 71091
   },
   "vavin": {
     "name": "Vavin",
     "x": 453.6,
-    "y": 335.6
+    "y": 335.6,
+    "group": 71117
   },
   "victor-hugo": {
     "name": "Victor Hugo",
     "x": 374.2,
-    "y": 259.6
+    "y": 259.6,
+    "group": 71315
   },
   "villejuif-paul-vaillant-couturier": {
     "name": "Villejuif Paul Vaillant-Couturier",
     "x": 525.0,
-    "y": 461.6
+    "y": 461.6,
+    "group": 70248
   },
   "villejuif-gustave-roussy": {
     "name": "Villejuif – Gustave Roussy",
     "x": 490.6,
-    "y": 471.0
+    "y": 471.0,
+    "group": 478860
   },
   "villejuif-louis-aragon": {
     "name": "Villejuif – Louis Aragon",
     "x": 524.1,
-    "y": 486.1
+    "y": 486.1,
+    "group": 70143
   },
   "villejuif-leo-lagrange": {
     "name": "Villejuif – Léo Lagrange",
     "x": 517.1,
-    "y": 439.0
+    "y": 439.0,
+    "group": 70375
   },
   "villiers": {
     "name": "Villiers",
     "x": 427.7,
-    "y": 228.5
+    "y": 228.5,
+    "group": 71403
   },
   "volontaires": {
     "name": "Volontaires",
     "x": 415.3,
-    "y": 337.5
+    "y": 337.5,
+    "group": 71113
   },
   "voltaire": {
     "name": "Voltaire",
     "x": 546.3,
-    "y": 292.4
+    "y": 292.4,
+    "group": 71750
   },
   "wagram": {
     "name": "Wagram",
     "x": 409.4,
-    "y": 221.0
+    "y": 221.0,
+    "group": 71423
   },
   "ecole-militaire": {
     "name": "École Militaire",
     "x": 412.5,
-    "y": 300.6
+    "y": 300.6,
+    "group": 71224
   },
   "ecole-veterinaire-de-maisons-alfort": {
     "name": "École Vétérinaire de Maisons-Alfort",
     "x": 623.3,
-    "y": 411.1
+    "y": 411.1,
+    "group": 70522
   },
   "eglise-de-pantin": {
     "name": "Église de Pantin",
     "x": 605.8,
-    "y": 195.2
+    "y": 195.2,
+    "group": 72024
   },
   "eglise-dauteuil": {
     "name": "Église d’Auteuil",
     "x": 344.8,
-    "y": 322.0
+    "y": 322.0,
+    "group": 71166
   },
   "etienne-marcel": {
     "name": "Étienne Marcel",
     "x": 491.1,
-    "y": 275.6
+    "y": 275.6,
+    "group": 479068
   }
 };
 
@@ -2307,7 +2628,9 @@ export const metroRoutes = [
       "gambetta",
       "porte-de-bagnolet",
       "gallieni"
-    ]
+    ],
+    "routeIndex": 0,
+    "direction": 0
   },
   {
     "line": "3",
@@ -2335,7 +2658,9 @@ export const metroRoutes = [
       "louise-michel",
       "anatole-france",
       "pont-de-levallois-becon"
-    ]
+    ],
+    "routeIndex": 1,
+    "direction": 1
   },
   {
     "line": "3",
@@ -2365,7 +2690,9 @@ export const metroRoutes = [
       "gambetta",
       "porte-de-bagnolet",
       "gallieni"
-    ]
+    ],
+    "routeIndex": 2,
+    "direction": 0
   },
   {
     "line": "3",
@@ -2395,7 +2722,9 @@ export const metroRoutes = [
       "louise-michel",
       "anatole-france",
       "pont-de-levallois-becon"
-    ]
+    ],
+    "routeIndex": 3,
+    "direction": 1
   },
   {
     "line": "7",
@@ -2434,7 +2763,9 @@ export const metroRoutes = [
       "porte-divry",
       "pierre-et-marie-curie",
       "mairie-divry"
-    ]
+    ],
+    "routeIndex": 4,
+    "direction": 1
   },
   {
     "line": "7",
@@ -2472,7 +2803,9 @@ export const metroRoutes = [
       "aubervilliers-pantin-quatre-chemins",
       "fort-daubervilliers",
       "la-courneuve-8-mai-1945"
-    ]
+    ],
+    "routeIndex": 5,
+    "direction": 0
   },
   {
     "line": "7",
@@ -2511,7 +2844,9 @@ export const metroRoutes = [
       "aubervilliers-pantin-quatre-chemins",
       "fort-daubervilliers",
       "la-courneuve-8-mai-1945"
-    ]
+    ],
+    "routeIndex": 6,
+    "direction": 0
   },
   {
     "line": "8",
@@ -2549,7 +2884,9 @@ export const metroRoutes = [
       "creteil-universite",
       "creteilprefecture",
       "creteil-pointe-du-lac"
-    ]
+    ],
+    "routeIndex": 7,
+    "direction": 1
   },
   {
     "line": "8",
@@ -2591,7 +2928,9 @@ export const metroRoutes = [
       "creteil-universite",
       "creteilprefecture",
       "creteil-pointe-du-lac"
-    ]
+    ],
+    "routeIndex": 8,
+    "direction": 1
   },
   {
     "line": "8",
@@ -2622,7 +2961,9 @@ export const metroRoutes = [
       "boucicaut",
       "lourmel",
       "balard"
-    ]
+    ],
+    "routeIndex": 9,
+    "direction": 0
   },
   {
     "line": "8",
@@ -2665,7 +3006,9 @@ export const metroRoutes = [
       "boucicaut",
       "lourmel",
       "balard"
-    ]
+    ],
+    "routeIndex": 10,
+    "direction": 0
   },
   {
     "line": "8",
@@ -2708,7 +3051,9 @@ export const metroRoutes = [
       "creteil-universite",
       "creteilprefecture",
       "creteil-pointe-du-lac"
-    ]
+    ],
+    "routeIndex": 11,
+    "direction": 1
   },
   {
     "line": "1",
@@ -2738,7 +3083,9 @@ export const metroRoutes = [
       "saint-mande",
       "berault",
       "chateau-de-vincennes"
-    ]
+    ],
+    "routeIndex": 12,
+    "direction": 0
   },
   {
     "line": "9",
@@ -2780,7 +3127,9 @@ export const metroRoutes = [
       "robespierre",
       "croix-de-chavaux",
       "mairie-de-montreuil"
-    ]
+    ],
+    "routeIndex": 13,
+    "direction": 1
   },
   {
     "line": "9",
@@ -2819,7 +3168,9 @@ export const metroRoutes = [
       "robespierre",
       "croix-de-chavaux",
       "mairie-de-montreuil"
-    ]
+    ],
+    "routeIndex": 14,
+    "direction": 1
   },
   {
     "line": "9",
@@ -2843,7 +3194,9 @@ export const metroRoutes = [
       "robespierre",
       "croix-de-chavaux",
       "mairie-de-montreuil"
-    ]
+    ],
+    "routeIndex": 15,
+    "direction": 1
   },
   {
     "line": "9",
@@ -2885,7 +3238,9 @@ export const metroRoutes = [
       "marcel-sembat",
       "billancourt",
       "pont-de-sevres"
-    ]
+    ],
+    "routeIndex": 16,
+    "direction": 0
   },
   {
     "line": "10",
@@ -2910,7 +3265,9 @@ export const metroRoutes = [
       "cardinal-lemoine",
       "jussieu",
       "gare-d-austerlitz"
-    ]
+    ],
+    "routeIndex": 17,
+    "direction": 1
   },
   {
     "line": "10",
@@ -2934,7 +3291,9 @@ export const metroRoutes = [
       "cardinal-lemoine",
       "jussieu",
       "gare-d-austerlitz"
-    ]
+    ],
+    "routeIndex": 18,
+    "direction": 1
   },
   {
     "line": "10",
@@ -2959,7 +3318,9 @@ export const metroRoutes = [
       "porte-dauteuil",
       "boulogne-jean-jaures",
       "boulogne-pont-de-saint-cloud"
-    ]
+    ],
+    "routeIndex": 19,
+    "direction": 0
   },
   {
     "line": "11",
@@ -2979,7 +3340,9 @@ export const metroRoutes = [
       "rambuteau",
       "hotel-de-ville",
       "chatelet"
-    ]
+    ],
+    "routeIndex": 20,
+    "direction": 1
   },
   {
     "line": "11",
@@ -3003,7 +3366,9 @@ export const metroRoutes = [
       "rambuteau",
       "hotel-de-ville",
       "chatelet"
-    ]
+    ],
+    "routeIndex": 21,
+    "direction": 1
   },
   {
     "line": "11",
@@ -3015,7 +3380,9 @@ export const metroRoutes = [
       "la-dhuys",
       "coteaux-beauclair",
       "rosny-bois-perrier"
-    ]
+    ],
+    "routeIndex": 22,
+    "direction": 0
   },
   {
     "line": "11",
@@ -3039,7 +3406,9 @@ export const metroRoutes = [
       "la-dhuys",
       "coteaux-beauclair",
       "rosny-bois-perrier"
-    ]
+    ],
+    "routeIndex": 23,
+    "direction": 0
   },
   {
     "line": "1",
@@ -3069,7 +3438,9 @@ export const metroRoutes = [
       "pont-de-neuilly",
       "esplanade-de-la-defense",
       "la-defense"
-    ]
+    ],
+    "routeIndex": 24,
+    "direction": 1
   },
   {
     "line": "3bis",
@@ -3078,7 +3449,9 @@ export const metroRoutes = [
       "saint-fargeau",
       "pelleport",
       "gambetta"
-    ]
+    ],
+    "routeIndex": 25,
+    "direction": 1
   },
   {
     "line": "3bis",
@@ -3087,7 +3460,9 @@ export const metroRoutes = [
       "pelleport",
       "saint-fargeau",
       "porte-des-lilas"
-    ]
+    ],
+    "routeIndex": 26,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3101,7 +3476,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 27,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3127,7 +3504,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 28,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3138,7 +3517,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 29,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3147,7 +3528,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 30,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3163,7 +3546,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 31,
+    "direction": 1
   },
   {
     "line": "14",
@@ -3184,7 +3569,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 32,
+    "direction": 1
   },
   {
     "line": "14",
@@ -3210,7 +3597,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 33,
+    "direction": 1
   },
   {
     "line": "14",
@@ -3234,7 +3623,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 34,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3248,7 +3639,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 35,
+    "direction": 1
   },
   {
     "line": "14",
@@ -3260,7 +3653,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 36,
+    "direction": 1
   },
   {
     "line": "14",
@@ -3268,7 +3663,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 37,
+    "direction": 1
   },
   {
     "line": "14",
@@ -3286,7 +3683,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 38,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3302,7 +3701,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 39,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3322,7 +3723,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 40,
+    "direction": 0
   },
   {
     "line": "14",
@@ -3345,7 +3748,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 41,
+    "direction": 1
   },
   {
     "line": "14",
@@ -3363,7 +3768,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 42,
+    "direction": 1
   },
   {
     "line": "14",
@@ -3373,7 +3780,9 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 43,
+    "direction": 1
   },
   {
     "line": "13",
@@ -3402,7 +3811,9 @@ export const metroRoutes = [
       "gabriel-peri",
       "les-agnettes",
       "asnieres-gennevilliers-les-courtilles"
-    ]
+    ],
+    "routeIndex": 44,
+    "direction": 1
   },
   {
     "line": "13",
@@ -3433,7 +3844,9 @@ export const metroRoutes = [
       "saint-denis-porte-de-paris",
       "basilique-de-saint-denis",
       "saint-denis-universite"
-    ]
+    ],
+    "routeIndex": 45,
+    "direction": 1
   },
   {
     "line": "12",
@@ -3469,7 +3882,9 @@ export const metroRoutes = [
       "porte-de-versailles",
       "corentin-celton",
       "mairie-dissy"
-    ]
+    ],
+    "routeIndex": 46,
+    "direction": 0
   },
   {
     "line": "12",
@@ -3505,7 +3920,9 @@ export const metroRoutes = [
       "front-populaire",
       "aime-cesaire",
       "mairie-daubervilliers"
-    ]
+    ],
+    "routeIndex": 47,
+    "direction": 1
   },
   {
     "line": "5",
@@ -3532,7 +3949,9 @@ export const metroRoutes = [
       "saint-marcel",
       "campo-formio",
       "place-ditalie"
-    ]
+    ],
+    "routeIndex": 48,
+    "direction": 1
   },
   {
     "line": "9",
@@ -3541,7 +3960,9 @@ export const metroRoutes = [
       "marcel-sembat",
       "billancourt",
       "pont-de-sevres"
-    ]
+    ],
+    "routeIndex": 49,
+    "direction": 0
   },
   {
     "line": "9",
@@ -3550,7 +3971,9 @@ export const metroRoutes = [
       "robespierre",
       "croix-de-chavaux",
       "mairie-de-montreuil"
-    ]
+    ],
+    "routeIndex": 50,
+    "direction": 1
   },
   {
     "line": "5",
@@ -3577,7 +4000,9 @@ export const metroRoutes = [
       "eglise-de-pantin",
       "bobigny-pantin-raymond-queneau",
       "bobigny-pablo-picasso"
-    ]
+    ],
+    "routeIndex": 51,
+    "direction": 0
   },
   {
     "line": "2",
@@ -3607,7 +4032,9 @@ export const metroRoutes = [
       "charles-de-gaulle-etoile",
       "victor-hugo",
       "porte-dauphine"
-    ]
+    ],
+    "routeIndex": 52,
+    "direction": 1
   },
   {
     "line": "2",
@@ -3637,7 +4064,9 @@ export const metroRoutes = [
       "alexandre-dumas",
       "avron",
       "nation"
-    ]
+    ],
+    "routeIndex": 53,
+    "direction": 0
   },
   {
     "line": "7",
@@ -3675,7 +4104,9 @@ export const metroRoutes = [
       "villejuif-leo-lagrange",
       "villejuif-paul-vaillant-couturier",
       "villejuif-louis-aragon"
-    ]
+    ],
+    "routeIndex": 54,
+    "direction": 1
   },
   {
     "line": "1",
@@ -3684,7 +4115,9 @@ export const metroRoutes = [
       "pont-de-neuilly",
       "esplanade-de-la-defense",
       "la-defense"
-    ]
+    ],
+    "routeIndex": 55,
+    "direction": 1
   },
   {
     "line": "5",
@@ -3710,7 +4143,9 @@ export const metroRoutes = [
       "saint-marcel",
       "campo-formio",
       "place-ditalie"
-    ]
+    ],
+    "routeIndex": 56,
+    "direction": 1
   },
   {
     "line": "5",
@@ -3735,7 +4170,9 @@ export const metroRoutes = [
       "saint-marcel",
       "campo-formio",
       "place-ditalie"
-    ]
+    ],
+    "routeIndex": 57,
+    "direction": 1
   },
   {
     "line": "5",
@@ -3761,7 +4198,9 @@ export const metroRoutes = [
       "eglise-de-pantin",
       "bobigny-pantin-raymond-queneau",
       "bobigny-pablo-picasso"
-    ]
+    ],
+    "routeIndex": 58,
+    "direction": 0
   },
   {
     "line": "13",
@@ -3790,7 +4229,9 @@ export const metroRoutes = [
       "malakoff-plateau-de-vanves",
       "malakoff-rue-etienne-dolet",
       "chatillon-montrouge"
-    ]
+    ],
+    "routeIndex": 59,
+    "direction": 0
   },
   {
     "line": "13",
@@ -3821,7 +4262,9 @@ export const metroRoutes = [
       "malakoff-plateau-de-vanves",
       "malakoff-rue-etienne-dolet",
       "chatillon-montrouge"
-    ]
+    ],
+    "routeIndex": 60,
+    "direction": 0
   },
   {
     "line": "13",
@@ -3830,7 +4273,9 @@ export const metroRoutes = [
       "saint-denis-porte-de-paris",
       "basilique-de-saint-denis",
       "saint-denis-universite"
-    ]
+    ],
+    "routeIndex": 61,
+    "direction": 1
   },
   {
     "line": "12",
@@ -3838,7 +4283,9 @@ export const metroRoutes = [
       "porte-de-versailles",
       "corentin-celton",
       "mairie-dissy"
-    ]
+    ],
+    "routeIndex": 62,
+    "direction": 0
   },
   {
     "line": "12",
@@ -3872,7 +4319,9 @@ export const metroRoutes = [
       "front-populaire",
       "aime-cesaire",
       "mairie-daubervilliers"
-    ]
+    ],
+    "routeIndex": 63,
+    "direction": 1
   },
   {
     "line": "9",
@@ -3911,7 +4360,9 @@ export const metroRoutes = [
       "marcel-sembat",
       "billancourt",
       "pont-de-sevres"
-    ]
+    ],
+    "routeIndex": 64,
+    "direction": 0
   },
   {
     "line": "8",
@@ -3950,7 +4401,9 @@ export const metroRoutes = [
       "ecole-veterinaire-de-maisons-alfort",
       "maisons-alfort-stade",
       "maisons-alfort-les-juilliottes"
-    ]
+    ],
+    "routeIndex": 65,
+    "direction": 1
   },
   {
     "line": "1",
@@ -3977,7 +4430,9 @@ export const metroRoutes = [
       "pont-de-neuilly",
       "esplanade-de-la-defense",
       "la-defense"
-    ]
+    ],
+    "routeIndex": 66,
+    "direction": 1
   },
   {
     "line": "2",
@@ -4006,7 +4461,9 @@ export const metroRoutes = [
       "alexandre-dumas",
       "avron",
       "nation"
-    ]
+    ],
+    "routeIndex": 67,
+    "direction": 0
   },
   {
     "line": "1",
@@ -4033,7 +4490,9 @@ export const metroRoutes = [
       "saint-mande",
       "berault",
       "chateau-de-vincennes"
-    ]
+    ],
+    "routeIndex": 68,
+    "direction": 0
   },
   {
     "line": "6",
@@ -4066,7 +4525,9 @@ export const metroRoutes = [
       "boissiere",
       "kleber",
       "charles-de-gaulle-etoile"
-    ]
+    ],
+    "routeIndex": 69,
+    "direction": 1
   },
   {
     "line": "6",
@@ -4098,7 +4559,9 @@ export const metroRoutes = [
       "trocadero",
       "boissiere",
       "kleber"
-    ]
+    ],
+    "routeIndex": 70,
+    "direction": 1
   },
   {
     "line": "6",
@@ -4131,7 +4594,9 @@ export const metroRoutes = [
       "bel-air",
       "picpus",
       "nation"
-    ]
+    ],
+    "routeIndex": 71,
+    "direction": 0
   },
   {
     "line": "6",
@@ -4163,14 +4628,18 @@ export const metroRoutes = [
       "bel-air",
       "picpus",
       "nation"
-    ]
+    ],
+    "routeIndex": 72,
+    "direction": 0
   },
   {
     "line": "6",
     "stations": [
       "charles-de-gaulle-etoile",
       "kleber"
-    ]
+    ],
+    "routeIndex": 73,
+    "direction": 0
   },
   {
     "line": "7",
@@ -4206,7 +4675,9 @@ export const metroRoutes = [
       "porte-divry",
       "pierre-et-marie-curie",
       "mairie-divry"
-    ]
+    ],
+    "routeIndex": 74,
+    "direction": 1
   },
   {
     "line": "7",
@@ -4214,7 +4685,9 @@ export const metroRoutes = [
       "porte-divry",
       "pierre-et-marie-curie",
       "mairie-divry"
-    ]
+    ],
+    "routeIndex": 75,
+    "direction": 1
   },
   {
     "line": "7",
@@ -4249,7 +4722,9 @@ export const metroRoutes = [
       "villejuif-leo-lagrange",
       "villejuif-paul-vaillant-couturier",
       "villejuif-louis-aragon"
-    ]
+    ],
+    "routeIndex": 76,
+    "direction": 1
   },
   {
     "line": "7",
@@ -4258,7 +4733,9 @@ export const metroRoutes = [
       "aubervilliers-pantin-quatre-chemins",
       "fort-daubervilliers",
       "la-courneuve-8-mai-1945"
-    ]
+    ],
+    "routeIndex": 77,
+    "direction": 0
   },
   {
     "line": "2",
@@ -4287,7 +4764,9 @@ export const metroRoutes = [
       "charles-de-gaulle-etoile",
       "victor-hugo",
       "porte-dauphine"
-    ]
+    ],
+    "routeIndex": 78,
+    "direction": 1
   },
   {
     "line": "4",
@@ -4321,7 +4800,9 @@ export const metroRoutes = [
       "marcadet-poissonniers",
       "simplon",
       "porte-de-clignancourt"
-    ]
+    ],
+    "routeIndex": 79,
+    "direction": 0
   },
   {
     "line": "4",
@@ -4355,7 +4836,9 @@ export const metroRoutes = [
       "mairie-de-montrouge",
       "barbara",
       "bagneux-lucie-aubrac"
-    ]
+    ],
+    "routeIndex": 80,
+    "direction": 1
   },
   {
     "line": "4",
@@ -4384,7 +4867,9 @@ export const metroRoutes = [
       "mairie-de-montrouge",
       "barbara",
       "bagneux-lucie-aubrac"
-    ]
+    ],
+    "routeIndex": 81,
+    "direction": 1
   },
   {
     "line": "4",
@@ -4409,14 +4894,18 @@ export const metroRoutes = [
       "marcadet-poissonniers",
       "simplon",
       "porte-de-clignancourt"
-    ]
+    ],
+    "routeIndex": 82,
+    "direction": 0
   },
   {
     "line": "9",
     "stations": [
       "porte-de-saint-cloud",
       "pont-de-sevres"
-    ]
+    ],
+    "routeIndex": 83,
+    "direction": 0
   },
   {
     "line": "4",
@@ -4447,7 +4936,9 @@ export const metroRoutes = [
       "marcadet-poissonniers",
       "simplon",
       "porte-de-clignancourt"
-    ]
+    ],
+    "routeIndex": 84,
+    "direction": 0
   },
   {
     "line": "2",
@@ -4470,7 +4961,9 @@ export const metroRoutes = [
       "charles-de-gaulle-etoile",
       "victor-hugo",
       "porte-dauphine"
-    ]
+    ],
+    "routeIndex": 85,
+    "direction": 1
   },
   {
     "line": "5",
@@ -4494,7 +4987,9 @@ export const metroRoutes = [
       "eglise-de-pantin",
       "bobigny-pantin-raymond-queneau",
       "bobigny-pablo-picasso"
-    ]
+    ],
+    "routeIndex": 86,
+    "direction": 0
   },
   {
     "line": "8",
@@ -4536,7 +5031,9 @@ export const metroRoutes = [
       "boucicaut",
       "lourmel",
       "balard"
-    ]
+    ],
+    "routeIndex": 87,
+    "direction": 0
   },
   {
     "line": "7bis",
@@ -4548,7 +5045,9 @@ export const metroRoutes = [
       "botzaris",
       "place-des-fetes",
       "pre-saint-gervais"
-    ]
+    ],
+    "routeIndex": 88,
+    "direction": 0
   },
   {
     "line": "7bis",
@@ -4560,7 +5059,9 @@ export const metroRoutes = [
       "bolivar",
       "jaures",
       "louis-blanc"
-    ]
+    ],
+    "routeIndex": 89,
+    "direction": 1
   },
   {
     "line": "10",
@@ -4568,7 +5069,9 @@ export const metroRoutes = [
       "porte-dauteuil",
       "boulogne-jean-jaures",
       "boulogne-pont-de-saint-cloud"
-    ]
+    ],
+    "routeIndex": 90,
+    "direction": 0
   },
   {
     "line": "6",
@@ -4600,7 +5103,9 @@ export const metroRoutes = [
       "boissiere",
       "kleber",
       "charles-de-gaulle-etoile"
-    ]
+    ],
+    "routeIndex": 91,
+    "direction": 1
   },
   {
     "line": "6",
@@ -4623,7 +5128,9 @@ export const metroRoutes = [
       "boissiere",
       "kleber",
       "charles-de-gaulle-etoile"
-    ]
+    ],
+    "routeIndex": 92,
+    "direction": 1
   },
   {
     "line": "2",
@@ -4645,7 +5152,9 @@ export const metroRoutes = [
       "alexandre-dumas",
       "avron",
       "nation"
-    ]
+    ],
+    "routeIndex": 93,
+    "direction": 0
   },
   {
     "line": "13",
@@ -4657,7 +5166,9 @@ export const metroRoutes = [
       "porte-de-clichy",
       "brochant",
       "la-fourche"
-    ]
+    ],
+    "routeIndex": 94,
+    "direction": 0
   },
   {
     "line": "1",
@@ -4667,7 +5178,9 @@ export const metroRoutes = [
       "pont-de-neuilly",
       "esplanade-de-la-defense",
       "la-defense"
-    ]
+    ],
+    "routeIndex": 95,
+    "direction": 1
   },
   {
     "line": "2",
@@ -4696,7 +5209,9 @@ export const metroRoutes = [
       "charles-de-gaulle-etoile",
       "victor-hugo",
       "porte-dauphine"
-    ]
+    ],
+    "routeIndex": 96,
+    "direction": 1
   },
   {
     "line": "2",
@@ -4725,7 +5240,9 @@ export const metroRoutes = [
       "alexandre-dumas",
       "avron",
       "nation"
-    ]
+    ],
+    "routeIndex": 97,
+    "direction": 0
   },
   {
     "line": "2",
@@ -4753,7 +5270,9 @@ export const metroRoutes = [
       "alexandre-dumas",
       "avron",
       "nation"
-    ]
+    ],
+    "routeIndex": 98,
+    "direction": 0
   },
   {
     "line": "1",
@@ -4770,7 +5289,9 @@ export const metroRoutes = [
       "porte-maillot",
       "pont-de-neuilly",
       "la-defense"
-    ]
+    ],
+    "routeIndex": 99,
+    "direction": 1
   },
   {
     "line": "14",
@@ -4792,7 +5313,9 @@ export const metroRoutes = [
       "saint-ouen",
       "mairie-de-saint-ouen",
       "saint-denis-pleyel"
-    ]
+    ],
+    "routeIndex": 100,
+    "direction": 0
   },
   {
     "line": "6",
@@ -4822,7 +5345,9 @@ export const metroRoutes = [
       "bel-air",
       "picpus",
       "nation"
-    ]
+    ],
+    "routeIndex": 101,
+    "direction": 0
   },
   {
     "line": "9",
@@ -4841,7 +5366,9 @@ export const metroRoutes = [
       "nation",
       "porte-de-montreuil",
       "mairie-de-montreuil"
-    ]
+    ],
+    "routeIndex": 102,
+    "direction": 1
   },
   {
     "line": "4",
@@ -4859,7 +5386,9 @@ export const metroRoutes = [
       "gare-du-nord",
       "barbes-rochechouart",
       "porte-de-clignancourt"
-    ]
+    ],
+    "routeIndex": 103,
+    "direction": 0
   },
   {
     "line": "9",
@@ -4877,7 +5406,9 @@ export const metroRoutes = [
       "trocadero",
       "la-muette",
       "porte-de-saint-cloud"
-    ]
+    ],
+    "routeIndex": 104,
+    "direction": 0
   },
   {
     "line": "2",
@@ -4892,7 +5423,9 @@ export const metroRoutes = [
       "place-de-clichy",
       "charles-de-gaulle-etoile",
       "porte-dauphine"
-    ]
+    ],
+    "routeIndex": 105,
+    "direction": 1
   },
   {
     "line": "9",
@@ -4911,7 +5444,9 @@ export const metroRoutes = [
       "la-muette",
       "porte-de-saint-cloud",
       "pont-de-sevres"
-    ]
+    ],
+    "routeIndex": 106,
+    "direction": 0
   },
   {
     "line": "9",
@@ -4947,7 +5482,9 @@ export const metroRoutes = [
       "marcel-sembat",
       "billancourt",
       "pont-de-sevres"
-    ]
+    ],
+    "routeIndex": 107,
+    "direction": 0
   },
   {
     "line": "4",
@@ -4965,7 +5502,9 @@ export const metroRoutes = [
       "porte-dorleans",
       "mairie-de-montrouge",
       "bagneux-lucie-aubrac"
-    ]
+    ],
+    "routeIndex": 108,
+    "direction": 1
   },
   {
     "line": "6",
@@ -4982,7 +5521,9 @@ export const metroRoutes = [
       "place-ditalie",
       "bercy",
       "nation"
-    ]
+    ],
+    "routeIndex": 109,
+    "direction": 0
   },
   {
     "line": "1",
@@ -4992,7 +5533,9 @@ export const metroRoutes = [
       "gare-de-lyon",
       "bastille",
       "hotel-de-ville"
-    ]
+    ],
+    "routeIndex": 110,
+    "direction": 1
   },
   {
     "line": "12",
@@ -5026,7 +5569,9 @@ export const metroRoutes = [
       "porte-de-versailles",
       "corentin-celton",
       "mairie-dissy"
-    ]
+    ],
+    "routeIndex": 111,
+    "direction": 0
   },
   {
     "line": "1",
@@ -5034,7 +5579,9 @@ export const metroRoutes = [
       "chateau-de-vincennes",
       "nation",
       "gare-de-lyon"
-    ]
+    ],
+    "routeIndex": 112,
+    "direction": 1
   },
   {
     "line": "6",
@@ -5062,7 +5609,9 @@ export const metroRoutes = [
       "boissiere",
       "kleber",
       "charles-de-gaulle-etoile"
-    ]
+    ],
+    "routeIndex": 113,
+    "direction": 1
   },
   {
     "line": "6",
@@ -5079,7 +5628,9 @@ export const metroRoutes = [
       "boissiere",
       "kleber",
       "charles-de-gaulle-etoile"
-    ]
+    ],
+    "routeIndex": 114,
+    "direction": 1
   },
   {
     "line": "6",
@@ -5109,7 +5660,9 @@ export const metroRoutes = [
       "boissiere",
       "kleber",
       "charles-de-gaulle-etoile"
-    ]
+    ],
+    "routeIndex": 115,
+    "direction": 1
   },
   {
     "line": "1",
@@ -5126,7 +5679,9 @@ export const metroRoutes = [
       "gare-de-lyon",
       "nation",
       "chateau-de-vincennes"
-    ]
+    ],
+    "routeIndex": 116,
+    "direction": 0
   },
   {
     "line": "1",
@@ -5135,7 +5690,9 @@ export const metroRoutes = [
       "pont-de-neuilly",
       "porte-maillot",
       "charles-de-gaulle-etoile"
-    ]
+    ],
+    "routeIndex": 117,
+    "direction": 0
   },
   {
     "line": "2",
@@ -5163,7 +5720,9 @@ export const metroRoutes = [
       "alexandre-dumas",
       "avron",
       "nation"
-    ]
+    ],
+    "routeIndex": 118,
+    "direction": 0
   },
   {
     "line": "2",
@@ -5178,7 +5737,9 @@ export const metroRoutes = [
       "belleville",
       "pere-lachaise",
       "nation"
-    ]
+    ],
+    "routeIndex": 119,
+    "direction": 0
   },
   {
     "line": "2",
@@ -5199,7 +5760,9 @@ export const metroRoutes = [
       "charles-de-gaulle-etoile",
       "victor-hugo",
       "porte-dauphine"
-    ]
+    ],
+    "routeIndex": 120,
+    "direction": 1
   },
   {
     "line": "2",
@@ -5220,7 +5783,9 @@ export const metroRoutes = [
       "alexandre-dumas",
       "avron",
       "nation"
-    ]
+    ],
+    "routeIndex": 121,
+    "direction": 0
   },
   {
     "line": "6",
@@ -5246,7 +5811,9 @@ export const metroRoutes = [
       "bel-air",
       "picpus",
       "nation"
-    ]
+    ],
+    "routeIndex": 122,
+    "direction": 0
   },
   {
     "line": "1",
@@ -5270,7 +5837,9 @@ export const metroRoutes = [
       "pont-de-neuilly",
       "esplanade-de-la-defense",
       "la-defense"
-    ]
+    ],
+    "routeIndex": 123,
+    "direction": 1
   },
   {
     "line": "1",
@@ -5291,7 +5860,9 @@ export const metroRoutes = [
       "pont-de-neuilly",
       "esplanade-de-la-defense",
       "la-defense"
-    ]
+    ],
+    "routeIndex": 124,
+    "direction": 1
   },
   {
     "line": "1",
@@ -5315,7 +5886,9 @@ export const metroRoutes = [
       "saint-mande",
       "berault",
       "chateau-de-vincennes"
-    ]
+    ],
+    "routeIndex": 125,
+    "direction": 0
   },
   {
     "line": "9",
@@ -5354,7 +5927,9 @@ export const metroRoutes = [
       "michel-ange-molitor",
       "exelmans",
       "porte-de-saint-cloud"
-    ]
+    ],
+    "routeIndex": 126,
+    "direction": 0
   },
   {
     "line": "7",
@@ -5390,7 +5965,9 @@ export const metroRoutes = [
       "crimee",
       "corentin-cariou",
       "porte-de-la-villette"
-    ]
+    ],
+    "routeIndex": 127,
+    "direction": 0
   },
   {
     "line": "14",
@@ -5414,14 +5991,18 @@ export const metroRoutes = [
       "chevilly-larue",
       "thiais-orly",
       "aeroport-dorly"
-    ]
+    ],
+    "routeIndex": 128,
+    "direction": 1
   },
   {
     "line": "9",
     "stations": [
       "mairie-de-montreuil",
       "porte-de-montreuil"
-    ]
+    ],
+    "routeIndex": 129,
+    "direction": 0
   },
   {
     "line": "7",
@@ -5433,7 +6014,9 @@ export const metroRoutes = [
       "maison-blanche",
       "tolbiac",
       "place-ditalie"
-    ]
+    ],
+    "routeIndex": 130,
+    "direction": 0
   },
   {
     "line": "7",
@@ -5445,7 +6028,9 @@ export const metroRoutes = [
       "villejuif-leo-lagrange",
       "villejuif-paul-vaillant-couturier",
       "villejuif-louis-aragon"
-    ]
+    ],
+    "routeIndex": 131,
+    "direction": 1
   },
   {
     "line": "13",
@@ -5457,26 +6042,13 @@ export const metroRoutes = [
       "gabriel-peri",
       "les-agnettes",
       "asnieres-gennevilliers-les-courtilles"
-    ]
+    ],
+    "routeIndex": 132,
+    "direction": 1
   }
 ];
 
 export const walkingEdges = [
-  [
-    "champs-elysees",
-    "pont-alexandre-iii",
-    0.43
-  ],
-  [
-    "pont-alexandre-iii",
-    "obelisque-de-louxor",
-    0.56
-  ],
-  [
-    "obelisque-de-louxor",
-    "place-vendome",
-    0.61
-  ],
   [
     "place-vendome",
     "palais-garnier",
@@ -5564,8 +6136,23 @@ export const walkingEdges = [
   ],
   [
     "gare-saint-lazare",
+    "obelisque-de-louxor",
+    1.15
+  ],
+  [
+    "obelisque-de-louxor",
+    "pont-alexandre-iii",
+    0.56
+  ],
+  [
+    "pont-alexandre-iii",
+    "champs-elysees",
+    0.43
+  ],
+  [
+    "champs-elysees",
     "arc-de-triomphe",
-    2.02
+    1.25
   ],
   [
     "arc-de-triomphe",
@@ -5598,11 +6185,6 @@ export const walkingEdges = [
     0.83
   ],
   [
-    "arc-de-triomphe",
-    "champs-elysees",
-    1.25
-  ],
-  [
     "notre-dame",
     "chatelet",
     0.62
@@ -5631,6 +6213,11 @@ export const walkingEdges = [
     "les-invalides",
     "obelisque-de-louxor",
     1.28
+  ],
+  [
+    "obelisque-de-louxor",
+    "place-vendome",
+    0.61
   ],
   [
     "place-vendome",

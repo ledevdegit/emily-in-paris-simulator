@@ -1,10 +1,12 @@
 import { places, stations, metroLines } from './data.js';
 import { findMetroRoute, getPlace, getStation, getLine, getLinesAtStation } from './routing.js';
 import { clampToMap, distanceBetween, findNearest, moveToward } from './game.js';
+import { formatDepartureTime, getUpcomingDepartures, loadMetroSchedule } from './schedules.js';
 
 const svgNamespace = 'http://www.w3.org/2000/svg';
 const map = document.querySelector('#map');
 const baseLayer = document.querySelector('#base-layer');
+const geographyLayer = document.querySelector('#geography-layer');
 const linesLayer = document.querySelector('#lines-layer');
 const locationsLayer = document.querySelector('#locations-layer');
 const routeLayer = document.querySelector('#route-layer');
@@ -18,6 +20,7 @@ const locationName = document.querySelector('#location-name');
 const locationDetail = document.querySelector('#location-detail');
 const nearbyStation = document.querySelector('#nearby-station');
 const metroInfo = document.querySelector('#metro-info');
+const schedulePanel = document.querySelector('#schedule-panel');
 const discoveryProgress = document.querySelector('#discovery-progress');
 const discoveryList = document.querySelector('#discovery-list');
 const status = document.querySelector('#status');
@@ -42,6 +45,10 @@ const state = {
   discoveredPlaces: new Set(['chatelet']),
   visitedStations: new Set(['chatelet']),
   metro: null,
+  geography: null,
+  geographyLoaded: false,
+  scheduleCache: null,
+  scheduleRequest: 0,
   animationFrame: null,
   lastFrame: 0
 };
@@ -65,26 +72,44 @@ function setStatus(message) {
 }
 
 function renderBase() {
-  baseLayer.replaceChildren();
-  baseLayer.append(
-    svgElement('rect', { x: 0, y: 0, width: 1000, height: 700, rx: 24, class: 'map-background' }),
-    svgElement('path', { d: 'M-20 480 C170 390 280 470 420 390 S700 290 1020 410', class: 'seine' }),
-    svgElement('path', { d: 'M-20 500 C170 410 280 490 420 410 S700 310 1020 430', class: 'seine-bank' }),
-    svgElement('circle', { cx: 500, cy: 95, r: 72, class: 'park' }),
-    svgElement('circle', { cx: 820, cy: 110, r: 58, class: 'park' }),
-    svgElement('rect', { x: 430, y: 250, width: 90, height: 48, rx: 12, class: 'park' }),
-    svgElement('text', { x: 710, y: 405, class: 'river-label' }, 'LA SEINE'),
-    svgElement('text', { x: 460, y: 82, class: 'district-label' }, 'MONTMARTRE'),
-    svgElement('text', { x: 300, y: 585, class: 'district-label' }, 'MONTPARNASSE')
+  baseLayer.replaceChildren(
+    svgElement('rect', { x: 0, y: 0, width: 1000, height: 700, rx: 24, class: 'map-background' })
   );
+}
 
-  const streets = [
-    'M80 180 L900 520', 'M120 570 L850 100', 'M100 260 L900 260',
-    'M180 80 L180 630', 'M350 60 L350 650', 'M525 40 L525 650',
-    'M700 60 L700 640', 'M850 100 L850 600', 'M70 410 L930 410',
-    'M250 200 L750 550', 'M250 550 L750 200'
-  ];
-  for (const d of streets) baseLayer.append(svgElement('path', { d, class: 'street' }));
+function renderGeography() {
+  geographyLayer.replaceChildren();
+  const geography = state.geography;
+  if (!geography) return;
+
+  const addPath = (d, className) => {
+    if (d) geographyLayer.append(svgElement('path', { d, class: className }));
+  };
+  addPath(geography.water, 'geography-water');
+  addPath(geography.parks.grass, 'geography-park grass');
+  addPath(geography.parks.wood, 'geography-park wood');
+  addPath(geography.parks.cemetery, 'geography-park cemetery');
+  addPath((state.lite ? geography.roads.major : geography.roads.all).join(''), 'geography-road');
+  if (!state.lite) {
+    const heritagePath = geography.heritage.map((point) => `M${point.x - 1},${point.y}a1,1 0 1,0 2,0a1,1 0 1,0 -2,0`).join('');
+    addPath(heritagePath, 'geography-heritage');
+  }
+  for (const district of geography.districts) {
+    geographyLayer.append(svgElement('text', { x: district.x, y: district.y, class: 'district-label' }, district.name));
+  }
+}
+
+async function loadGeography() {
+  if (state.geographyLoaded) return;
+  state.geographyLoaded = true;
+  try {
+    const { atlasGeography } = await import('./geography.js');
+    state.geography = atlasGeography;
+    renderGeography();
+  } catch {
+    state.geographyLoaded = false;
+    setStatus('La géographie Atlas n’a pas pu être chargée.');
+  }
 }
 
 function renderLines() {
@@ -253,6 +278,52 @@ function updateDiscovery() {
   }
 }
 
+function hideSchedule() {
+  state.scheduleRequest += 1;
+  schedulePanel.hidden = true;
+  schedulePanel.replaceChildren();
+}
+
+async function showSchedule(stationId) {
+  const request = ++state.scheduleRequest;
+  const station = getStation(stationId);
+  schedulePanel.hidden = false;
+  schedulePanel.textContent = 'Chargement des prochains départs…';
+
+  try {
+    if (!state.scheduleCache) state.scheduleCache = await loadMetroSchedule();
+    if (request !== state.scheduleRequest) return;
+    const { network, service } = state.scheduleCache;
+    const now = new Date();
+    const date = now.toISOString().slice(0, 10);
+    const nowSeconds = now.getUTCHours() * 3600 + now.getUTCMinutes() * 60 + now.getUTCSeconds();
+    const departures = getUpcomingDepartures(network, service, station.group, date, 4, nowSeconds);
+    schedulePanel.replaceChildren(htmlElement('p', 'eyebrow', 'PROCHAINS DÉPARTS'));
+
+    if (!departures.length) {
+      schedulePanel.append(htmlElement('p', '', 'Aucun départ disponible pour cette date.'));
+      return;
+    }
+
+    const list = htmlElement('ul', 'schedule-list');
+    for (const departure of departures) {
+      const item = htmlElement('li');
+      const badge = htmlElement('span', 'line-badge', `Ligne ${departure.line}`);
+      const line = getLine(departure.line);
+      if (line) badge.style.backgroundColor = line.color;
+      item.append(
+        badge,
+        htmlElement('span', '', departure.destination),
+        htmlElement('time', '', formatDepartureTime(departure.departure))
+      );
+      list.append(item);
+    }
+    schedulePanel.append(list);
+  } catch {
+    if (request === state.scheduleRequest) schedulePanel.textContent = 'Horaires indisponibles.';
+  }
+}
+
 function updateNearby() {
   const stationNear = findNearest(state.player, stationItems, 38);
   const nextStationId = stationNear?.id ?? null;
@@ -371,6 +442,7 @@ function beginMetro(stationId) {
   renderMap();
   updateHud();
   setStatus(`Tu es à ${stations[stationId].name}. Choisis ta destination puis lance le train.`);
+  showSchedule(stationId);
 }
 
 function cancelMetro() {
@@ -384,6 +456,7 @@ function cancelMetro() {
   renderMap();
   updateHud();
   setStatus(`Tu restes à pied à ${stations[stationId].name}.`);
+  hideSchedule();
 }
 
 function startMetro() {
@@ -417,6 +490,7 @@ function startMetro() {
   updateHud();
   updateDiscovery();
   setStatus(`Départ de ${stations[originId].name} vers ${stations[destinationId].name}.`);
+  hideSchedule();
   requestTick();
 }
 
@@ -435,6 +509,7 @@ function exitMetro() {
   updateHud();
   updateDiscovery();
   setStatus(`Tu es descendu à ${station.name}. Tu peux continuer à pied.`);
+  hideSchedule();
 }
 
 function handleAction() {
@@ -621,9 +696,11 @@ cancelButton.addEventListener('click', cancelMetro);
 liteCheckbox.addEventListener('change', () => {
   state.lite = liteCheckbox.checked;
   document.body.classList.toggle('lite', state.lite);
+  if (state.geography) renderGeography();
 });
 
 renderBase();
+loadGeography();
 renderMap();
 updateHud();
 updateDiscovery();
