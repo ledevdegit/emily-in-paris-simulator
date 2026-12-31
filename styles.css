@@ -531,6 +531,168 @@ noscript {
   background: #fff0ed;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+.game-hud {
+  margin-bottom: 18px;
+  padding: 14px;
+  border: 1px solid #e2e8e1;
+  border-radius: 12px;
+  background: #fafcfa;
+}
+
+.game-hud strong {
+  display: block;
+  margin: 5px 0;
+  font-size: 20px;
+  letter-spacing: -0.025em;
+}
+
+.game-hud p:not(.eyebrow) {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.nearby-station {
+  display: inline-block;
+  color: var(--accent-dark);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 5px;
+  justify-content: center;
+  margin: 4px auto 10px;
+}
+
+.dpad button {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #d7ded7;
+  border-radius: 10px;
+  color: var(--green);
+  background: #fff;
+  font-size: 20px;
+  font-weight: 800;
+  touch-action: none;
+}
+
+.dpad button:active {
+  color: #fff;
+  background: var(--green);
+}
+
+.dpad-center {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  color: #b7c4b9;
+}
+
+.controls-help {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.secondary-button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border: 1px solid #d7ded7;
+  border-radius: 10px;
+  color: var(--green);
+  background: #fff;
+  font-weight: 700;
+}
+
+.discoveries {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.discoveries > strong {
+  display: block;
+  margin: 6px 0 10px;
+  font-size: 13px;
+}
+
+.discovery-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.discovery-list li {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.discovery-list li::before {
+  content: '✓';
+  margin-right: 7px;
+  color: var(--green);
+  font-weight: 800;
+}
+
+.metro-line.walk {
+  stroke-width: 3;
+  opacity: 0.22;
+}
+
+.metro-line.metro {
+  opacity: 0.58;
+}
+
+.place-marker.discovered .place-dot {
+  fill: var(--green);
+  stroke: var(--green);
+}
+
+.place-marker.discovered .place-label {
+  fill: var(--green);
+}
+
+.station-marker.nearby .station-dot {
+  r: 11px;
+  fill: var(--accent);
+  stroke: #fff;
+  stroke-width: 3;
+}
+
+.player-dot {
+  fill: var(--ink);
+  stroke: #fff;
+  stroke-width: 3;
+}
+
+.train-body {
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.train-wheel {
+  fill: var(--ink);
+}
+
+.route-line.current-leg {
+  stroke-width: 10;
+}
+
 @media (max-width: 850px) {
   .layout {
     grid-template-columns: 1fr;

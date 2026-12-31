@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explorez Paris à pied et prenez le métro avec une application web légère, sans 3D ni tuiles externes.">
-    <title>Paris à pied & métro</title>
+    <meta name="description" content="Un petit jeu web pour marcher dans Paris, découvrir les monuments et prendre le métro, sans 3D ni tuiles externes.">
+    <title>Paris à pied & métro — le jeu</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -14,51 +14,69 @@
           <span class="brand-mark" aria-hidden="true">P</span>
           <span>Paris, simplement.</span>
         </a>
-        <span class="light-badge">VERSION LÉGÈRE · SVG 2D</span>
+        <span class="light-badge">JEU LÉGER · SVG 2D</span>
       </header>
 
       <main class="layout">
-        <aside class="panel" aria-label="Calculateur de trajet">
+        <aside class="panel" aria-label="Contrôles du jeu">
           <div class="intro">
-            <p class="eyebrow">PARIS, EN TOUTE SIMPLICITÉ</p>
-            <h1>À pied ou en métro</h1>
-            <p>Une seule carte pour flâner entre les monuments et relier les stations.</p>
+            <p class="eyebrow">TON AVENTURE COMMENCE ICI</p>
+            <h1>Paris à pied & métro</h1>
+            <p>Marche jusqu’aux monuments, découvre les stations et prends le train pour continuer ton exploration.</p>
           </div>
 
-          <div class="mode-switch" role="group" aria-label="Choisir le mode de déplacement">
-            <button type="button" data-mode="walk" class="active" aria-pressed="true">À pied</button>
-            <button type="button" data-mode="metro" aria-pressed="false">Métro</button>
-          </div>
+          <section class="game-hud" aria-label="Position actuelle">
+            <p class="eyebrow">TA POSITION</p>
+            <strong id="location-name">Châtelet</strong>
+            <p id="location-detail">Tu es près d’une station de métro.</p>
+            <span id="nearby-station" class="nearby-station">Station Châtelet à portée</span>
+          </section>
 
-          <div class="field">
-            <label for="origin">Point de départ</label>
-            <select id="origin"></select>
+          <div class="dpad" aria-label="Se déplacer à pied">
+            <span></span>
+            <button type="button" data-direction="arrowup" aria-label="Marcher vers le haut">↑</button>
+            <span></span>
+            <button type="button" data-direction="arrowleft" aria-label="Marcher vers la gauche">←</button>
+            <span class="dpad-center" aria-hidden="true">●</span>
+            <button type="button" data-direction="arrowright" aria-label="Marcher vers la droite">→</button>
+            <span></span>
+            <button type="button" data-direction="arrowdown" aria-label="Marcher vers le bas">↓</button>
+            <span></span>
           </div>
-          <div class="field">
-            <label for="destination">Destination</label>
+          <p class="controls-help">Flèches ou WASD pour marcher · clic pour viser · E pour monter ou descendre</p>
+
+          <div id="destination-field" class="field" hidden>
+            <label for="destination">Ta destination en métro</label>
             <select id="destination"></select>
           </div>
 
-          <button type="button" id="calculate" class="primary-button">Calculer la balade</button>
+          <button type="button" id="action-button" class="primary-button">Monter au métro Châtelet</button>
+          <button type="button" id="cancel-button" class="secondary-button" hidden>Rester à pied</button>
 
           <label class="lite-toggle" for="lite">
             <input type="checkbox" id="lite" checked>
             <span>
-              <strong>Affichage léger</strong>
-              <small>Désactive les animations pour les petits PC.</small>
+              <strong>Mode économie</strong>
+              <small>Réduit la fréquence d’affichage pour les petits PC.</small>
             </span>
           </label>
 
-          <section id="itinerary" class="itinerary" aria-live="polite"></section>
+          <section id="metro-info" class="itinerary" aria-live="polite" hidden></section>
+
+          <section class="discoveries" aria-label="Progression de l’exploration">
+            <p class="eyebrow">TON EXPLORATION</p>
+            <strong id="discovery-progress">1/12 lieux · 1 station</strong>
+            <ul id="discovery-list" class="discovery-list"></ul>
+          </section>
         </aside>
 
-        <section class="map-card" aria-label="Carte schématique de Paris">
+        <section class="map-card" aria-label="Carte de jeu de Paris">
           <div class="map-header">
             <div>
-              <p class="eyebrow">PLAN SCHÉMATIQUE</p>
-              <h2 id="map-title">Explorez Paris à pied</h2>
+              <p class="eyebrow">TON TERRAIN DE JEU</p>
+              <h2 id="map-title">Explore Paris à pied</h2>
             </div>
-            <span id="map-mode" class="map-mode">MODE MARCHE</span>
+            <span id="map-mode" class="map-mode">À PIED</span>
           </div>
 
           <svg id="map" viewBox="0 0 1000 700" role="img" aria-labelledby="map-title">
@@ -70,7 +88,7 @@
           </svg>
 
           <div class="map-footer">
-            <span id="status" role="status">Cliquez sur un lieu de la carte ou choisissez une destination.</span>
+            <span id="status" role="status">Tu es à Châtelet. Marche avec les flèches ou clique sur la carte.</span>
             <span class="offline-note">Aucune tuile externe</span>
           </div>
         </section>
@@ -78,10 +96,10 @@
 
       <footer class="footer">
         <span>Paris à pied & métro</span>
-        <span>Plan et temps indicatifs · données simplifiées</span>
+        <span>Plan schématique · distances et temps indicatifs</span>
       </footer>
     </div>
-    <noscript>Activez JavaScript pour calculer les trajets et afficher la carte.</noscript>
+    <noscript>Activez JavaScript pour jouer à Paris à pied et en métro.</noscript>
     <script type="module" src="app.js"></script>
   </body>
 </html>

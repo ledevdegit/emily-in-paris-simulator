@@ -1,20 +1,21 @@
 # Paris à pied & métro
 
-Une petite application web statique qui fusionne l’exploration de Paris et le métro dans une seule carte schématique en SVG 2D.
+Un petit jeu web statique qui fusionne l’exploration de Paris et le métro dans une carte schématique en SVG 2D.
 
-## Fonctionnalités
+## Comment jouer
 
-- **Mode à pied** : choisir un point de départ et une destination parmi les monuments et quartiers, puis calculer un itinéraire avec distance et durée indicatives.
-- **Mode métro** : choisir deux stations et obtenir un itinéraire avec les lignes, les correspondances et le temps total estimatif.
-- **Carte cliquable** : sélectionner directement un lieu ou une station sur le plan.
-- **Affichage léger** : aucune 3D, aucune bibliothèque externe et aucune tuile de carte à charger. L’option « Affichage léger » désactive les animations.
-- **Responsive** : interface utilisable sur un petit PC, une tablette ou un téléphone.
+- **Marche** avec les flèches du clavier, les touches WASD, les boutons directionnels ou un clic sur la carte.
+- Approche-toi des monuments pour les **découvrir** et remplir ta progression.
+- Quand une station est à portée, appuie sur **E** ou clique sur **Monter au métro**.
+- Choisis ta destination, puis lance le train. Le trajet est animé avec les arrêts et les correspondances.
+- À l’arrêt, appuie sur **E** ou clique sur **Descendre** pour continuer l’exploration à pied.
+- Le **mode économie** réduit la fréquence d’affichage pour les petits PC.
 
-> Le plan et les temps sont volontairement simplifiés et indicatifs. Cette version n’est pas un plan officiel du réseau de métro.
+L’application n’utilise ni 3D, ni bibliothèque externe, ni tuile de carte. Le plan, les distances et les temps sont simplifiés et indicatifs ; ce n’est pas un plan officiel du réseau.
 
-## Lancer l’application
+## Lancer le jeu
 
-Les fichiers sont statiques. Depuis la racine du projet, lancer par exemple :
+Depuis la racine du projet :
 
 ```bash
 python3 -m http.server 8080
@@ -31,4 +32,4 @@ npm run check
 npm test
 ```
 
-Les tests vérifient la cohérence des données et les calculs de trajets à pied et en métro.
+Les tests vérifient la cohérence des données, les calculs de trajets et les fonctions de déplacement du jeu.
